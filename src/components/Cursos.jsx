@@ -94,48 +94,48 @@ export default function Cursos({ onOpenContact }) {
           {/* BANNER DESTACADO: CAPACITACIÓN ESTRELLA OBLIGATORIA */}
           <div className="star-course-hero-banner animate-fade-in">
             <div className="star-banner-badge-bar">
-              <span className="star-pill-urgent">🚨 CAPACITACIÓN CORPORATIVA OBLIGATORIA</span>
-              <span className="star-pill-date">📅 Plazo Legal: Antes del 30 de Noviembre</span>
+              <span className="star-pill-urgent">📢 REFORMA VIGENTE MTDH-2026-049</span>
+              <span className="star-pill-date">📅 Prórroga SUT: 31 Ene 2027 (2025) y 28 Feb 2027 (2026)</span>
             </div>
 
             <div className="star-banner-grid">
               <div className="star-banner-content">
-                <div className="star-banner-subtag">Acuerdo Ministerial MDT-2025-006 &bull; Ecuador</div>
+                <div className="star-banner-subtag">Acuerdo Ministerial MTDH-2026-049 &bull; Reforma MDT-2025-006</div>
                 <h2 className="star-banner-title">
-                  Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MDT-2025-006
+                  Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MTDH-2026-049
                 </h2>
                 <p className="star-banner-lead">
-                  Asegura el cumplimiento de tu empresa con la <strong>capacitación obligatoria de igualdad salarial</strong>.
-                  Todas las empresas deben realizar la Capacitación Anual de Igualdad Salarial antes del <strong>30 de noviembre</strong>.
+                  Cumple con las nuevas reglas del Ministerio de Trabajo y Desarrollo Humano sin duplicar costos:
+                  carga anual flexible de <strong>10 a 40 horas</strong>, convalidación de capacitaciones previas y plazos ampliados para reportar en el SUT hasta el <strong>31 de enero</strong> (2025) y <strong>28 de febrero de 2027</strong> (2026).
                 </p>
 
                 <div className="star-banner-highlights">
                   <div className="star-highlight-pill">
                     <span className="h-icon">⏳</span>
                     <div>
-                      <strong>Duración: 40 horas</strong>
-                      <span>Carga legal obligatoria</span>
+                      <strong>10 a 40 horas anuales</strong>
+                      <span>Presencial, virtual o híbrida</span>
                     </div>
                   </div>
                   <div className="star-highlight-pill">
                     <span className="h-icon">👥</span>
                     <div>
-                      <strong>Todo el personal</strong>
-                      <span>Dirigido a todos los colaboradores</span>
+                      <strong>100% personal y directivos</strong>
+                      <span>Incluye rep. legal y directorio</span>
                     </div>
                   </div>
                   <div className="star-highlight-pill">
-                    <span className="h-icon">🎯</span>
+                    <span className="h-icon">🔄</span>
                     <div>
-                      <strong>Equidad salarial</strong>
-                      <span>Alinearse al marco legal vigente</span>
+                      <strong>Convalidación de horas</strong>
+                      <span>Suman Planes y Prevención Acoso</span>
                     </div>
                   </div>
                   <div className="star-highlight-pill">
                     <span className="h-icon">📜</span>
                     <div>
-                      <strong>Certificado oficial</strong>
-                      <span>Con respaldo normativo MDT</span>
+                      <strong>Certificado y respaldo SUT</strong>
+                      <span>Válido ante inspecciones de oficio</span>
                     </div>
                   </div>
                 </div>

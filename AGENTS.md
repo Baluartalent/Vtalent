@@ -20,6 +20,7 @@ Estas reglas aplican a toda modificación dentro de `Vtalent/`.
 - **Separación Web vs. Moodle:** No incluir podcasts, enlaces de YouTube internos ni botones "Ingresar al Aula Virtual" en landings comerciales B2B a menos que el usuario lo solicite explícitamente.
 - **CTAs B2B oficiales:** Correo `mailto:info@baluartalent.com` y WhatsApp `https://wa.me/593964196795`.
 - **Contraste y alineación:** En fondos oscuros (`#0A2647` / gradientes hero), asegurar texto en `#ffffff`. Los párrafos descriptivos `.section-desc` deben alinearse a la izquierda (`text-align: left`).
+- **Modern Web Guidance (`GoogleChrome/modern-web-guidance`):** Al crear o modernizar vistas/componentes, priorizar APIs nativas de plataforma web sobre JS innecesario: `<details>`/`<summary>` + `::details-content` + `interpolate-size: allow-keywords` para acordeones (con `@media (prefers-reduced-motion: no-preference)`), `text-wrap: balance` en títulos y `text-wrap: pretty` en párrafos, `content-visibility: auto` en secciones bajo el pliegue, `fetchPriority="high"` + `width`/`height` en imágenes hero, y semántica HTML accesible (`<nav>`, `<article>`, `<time>`, `aria-hidden` en emojis decorativos). Para consultar guías puntuales: `npx --yes modern-web-guidance@latest search "<tema>" --telemetry=false`.
 
 ## 3. Verificador de Certificados (`/verificar-certificado`)
 - **Fuente única de verdad:** Endpoint seguro de Google Apps Script en `src/services/certificateService.js` (el Google Sheet es privado; nunca volver a consultar `docs.google.com/spreadsheets/.../gviz/tq`).

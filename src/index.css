@@ -7241,6 +7241,255 @@ footer {
   .seal-stats {
     flex-wrap: wrap;
   }
+
+  .igualdad-modules-grid,
+  .igualdad-deadlines-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   MODERN WEB GUIDANCE — IGUALDAD SALARIAL (MTDH-2026-049)
+   ========================================================================== */
+
+/* 1. Typographic wrapping (text-wrap: balance & pretty) */
+.igualdad-salarial-page :is(h1, h2, h3, h4) {
+  text-wrap: balance;
+}
+
+.igualdad-salarial-page :is(p, li) {
+  text-wrap: pretty;
+}
+
+/* 2. Rendering performance for below-the-fold sections */
+.igualdad-salarial-page > section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 520px;
+}
+
+/* 3. Modules & Timeline responsive layout */
+.igualdad-modules-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.igualdad-modules-grid .module-item-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.module-objective-box {
+  background: #f8fafc;
+  border-left: 3px solid var(--primary);
+  padding: 0.65rem 0.85rem;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 0.9rem;
+}
+
+.module-objective-box strong {
+  font-size: 0.8rem;
+  color: var(--primary);
+  display: block;
+}
+
+.module-objective-box span {
+  font-size: 0.82rem;
+  color: var(--text-main);
+}
+
+.igualdad-timeline-grid {
+  list-style: none;
+  padding: 0;
+  margin: 2.5rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.igualdad-timeline-card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 18px;
+  padding: 2rem 1.6rem;
+  position: relative;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+}
+
+.igualdad-timeline-step {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: rgba(30, 64, 175, 0.14);
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+  font-family: var(--font-heading);
+}
+
+.igualdad-timeline-tag {
+  background: rgba(13, 148, 136, 0.08);
+  color: var(--secondary);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.25rem 0.65rem;
+  border-radius: 50px;
+  display: inline-block;
+  margin-bottom: 0.9rem;
+}
+
+.igualdad-timeline-card h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin-bottom: 0.6rem;
+}
+
+.igualdad-timeline-card p {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* 4. Deadlines Strip (MTDH-2026-049) */
+.igualdad-deadlines-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.deadline-strip-item {
+  background: #ffffff;
+  border: 1px solid rgba(30, 64, 175, 0.16);
+  border-top: 4px solid var(--primary);
+  border-radius: 16px;
+  padding: 1.4rem 1.35rem;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+}
+
+.deadline-strip-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--secondary);
+  background: rgba(13, 148, 136, 0.1);
+  padding: 0.22rem 0.65rem;
+  border-radius: 50px;
+  margin-bottom: 0.6rem;
+}
+
+.deadline-strip-item strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--text-heading);
+  margin-bottom: 0.45rem;
+}
+
+.deadline-strip-item p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* 5. Deliverables group heading */
+.deliverables-group-title {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.8rem;
+}
+
+.deliverables-group-primary {
+  color: var(--primary);
+}
+
+.deliverables-group-secondary {
+  color: var(--secondary);
+}
+
+/* 6. Native <details> FAQ Accordion (Modern Web Guidance) */
+.faq-native-accordion details.faq-accordion-item {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  overflow: clip;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-native-accordion details.faq-accordion-item[open] {
+  border-color: var(--primary);
+  box-shadow: 0 6px 20px rgba(68, 81, 197, 0.08);
+}
+
+.faq-native-accordion summary.faq-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1.2rem 1.5rem;
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  user-select: none;
+}
+
+.faq-native-accordion summary.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-native-accordion summary.faq-summary::before {
+  content: "";
+  inline-size: 0.65rem;
+  block-size: 0.65rem;
+  flex-shrink: 0;
+  border-right: 2.5px solid var(--primary);
+  border-bottom: 2.5px solid var(--primary);
+  rotate: -45deg;
+  transform-origin: center;
+}
+
+.faq-native-accordion details[open] > summary.faq-summary::before {
+  rotate: 45deg;
+}
+
+.faq-native-accordion summary.faq-summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+  border-radius: 14px;
+}
+
+.faq-native-accordion details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.faq-native-accordion details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-native-accordion summary.faq-summary::before {
+    transition: rotate 0.2s ease;
+  }
+
+  .faq-native-accordion details::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.28s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+@media (max-width: 992px) {
+  .igualdad-deadlines-strip {
+    grid-template-columns: 1fr;
+  }
 }
 
 

@@ -78,8 +78,8 @@ export const generateIgualdadSalarialJsonLd = () => {
   return {
     "@context": "https://schema.org",
     "@type": "Course",
-    "name": "Capacitación Obligatoria: Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MDT-2025-006",
-    "description": "Capacitación anual obligatoria de 40 horas académicas en equidad salarial y no discriminación para todo el personal de la empresa, conforme a la Ley Orgánica de Igualdad Salarial y el Acuerdo Ministerial MDT-2025-006 en Ecuador.",
+    "name": "Capacitación Obligatoria: Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MTDH-2026-049",
+    "description": "Capacitación anual obligatoria de 10 a 40 horas académicas en equidad salarial, convalidación de horas y cumplimiento para reporte en el SUT (plazos 31 de enero y 28 de febrero de 2027), conforme al Acuerdo Ministerial MTDH-2026-049 y MDT-2025-006 en Ecuador.",
     "url": `${BASE_URL}/capacitacion-igualdad-salarial`,
     "provider": {
       "@type": "Organization",
@@ -90,7 +90,7 @@ export const generateIgualdadSalarialJsonLd = () => {
       "@type": "CourseInstance",
       "courseMode": "Blended",
       "courseWorkload": "PT40H",
-      "description": "Modalidad virtual asincrónica 24/7 y talleres in-company presenciales para todo el personal de la empresa."
+      "description": "Modalidad presencial, virtual (sincrónica o asincrónica 24/7) o híbrida de 10 a 40 horas para todo el personal, representante legal y directorio."
     },
     "offers": {
       "@type": "Offer",
@@ -98,7 +98,7 @@ export const generateIgualdadSalarialJsonLd = () => {
       "availability": "https://schema.org/InStock",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Cotización corporativa B2B para todo el personal de la empresa con fecha límite antes del 30 de noviembre."
+      "description": "Cotización corporativa B2B con diagnóstico de convalidación de horas y respaldo para reporte en el SUT (31 de enero de 2027 para 2025 y 28 de febrero de 2027 para 2026)."
     }
   };
 };
@@ -119,10 +119,10 @@ const SEO_ROUTES = {
     structuredData: generateCoursesJsonLd
   },
   'capacitacion-igualdad-salarial': {
-    title: 'Capacitación Obligatoria Ley de Igualdad Salarial MDT-2025-006 | BALUARTALENT & Co.',
-    description: 'Asegura el cumplimiento de tu empresa con la capacitación obligatoria de igualdad salarial (Acuerdo Ministerial MDT-2025-006). 40 horas, todo el personal, plazo antes del 30 de noviembre en Ecuador.',
+    title: 'Capacitación Igualdad Salarial MTDH-2026-049 y Prórroga SUT | BALUARTALENT & Co.',
+    description: 'Cumple con el Acuerdo Ministerial MTDH-2026-049 (reforma MDT-2025-006): capacitación de 10 a 40 horas, convalidación de horas previas y reporte SUT hasta 31 ene 2027 (2025) y 28 feb 2027 (2026).',
     canonical: `${BASE_URL}/capacitacion-igualdad-salarial`,
-    keywords: 'ley organica de igualdad salarial ecuador, acuerdo ministerial mdt-2025-006, capacitacion obligatoria igualdad salarial, capacitacion 30 de noviembre mdt, capacitacion igualdad salarial empresas quito, valoracion objetiva de puestos sin sesgo, brecha salarial ecuador',
+    keywords: 'acuerdo ministerial mtdh-2026-049, ley organica igualdad salarial ecuador, prorroga igualdad salarial sut 2027, mdt-2025-006, mdt-2025-184 planes de igualdad, convalidacion horas igualdad salarial, capacitacion 10 a 40 horas igualdad salarial',
     structuredData: generateIgualdadSalarialJsonLd
   },
   'verificar-certificado': {

@@ -16,7 +16,7 @@ Estas reglas aplican a toda modificación dentro de `Vtalent/`.
 - **Logo y Favicon oficiales:** `public/logo.png` (`579x144`, ~10 KB), `public/favicon-32x32.png`, `public/favicon.png` (`192x192`) y `public/apple-touch-icon.png` (`180x180`) referenciados en `index.html`.
 
 ## 2. Reglas de Contenido y UX
-- **Nombre de marca oficial:** Escribir siempre **`Baluartalent`** (en *title case*, igual que en el logo; nunca `BALUARTALENT` en mayúsculas sostenidas), manteniendo **`& Co.`** donde corresponda (`Baluartalent & Co.`).
+- **Nombre de marca oficial:** Escribir siempre **`BaluarTalent`** (en *title case*, igual que en el logo; nunca `BALUARTALENT` en mayúsculas sostenidas), manteniendo **`& Co.`** donde corresponda (`BaluarTalent & Co.`).
 - **No duplicar programas insignia:** Si un curso corporativo B2B tiene banner destacado en `src/components/Cursos.jsx` y landing propia (ej. `/capacitacion-igualdad-salarial`), no repetirlo como tarjeta dentro de `src/data/coursesData.js`.
 - **Separación Web vs. Moodle:** No incluir podcasts, enlaces de YouTube internos ni botones "Ingresar al Aula Virtual" en landings comerciales B2B a menos que el usuario lo solicite explícitamente.
 - **CTAs B2B oficiales:** Correo `mailto:info@baluartalent.com` y WhatsApp `https://wa.me/593964196795`.

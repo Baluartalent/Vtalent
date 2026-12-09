@@ -88,7 +88,7 @@ export default function ValoresCorporativos() {
           <div className="section-intro" style={{ marginBottom: '2rem', maxWidth: '800px' }}>
             <h2>Nuestra Cultura Organizacional</h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '1rem', fontWeight: '400', lineHeight: '1.6' }}>
-              En Baluartalent & Co. nos guían principios sólidos que definen nuestra forma de trabajar y el compromiso que asumimos con cada organización y profesional.
+              En BaluarTalent & Co. nos guían principios sólidos que definen nuestra forma de trabajar y el compromiso que asumimos con cada organización y profesional.
             </p>
           </div>
 

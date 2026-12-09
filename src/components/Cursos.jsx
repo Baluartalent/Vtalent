@@ -63,8 +63,8 @@ export default function Cursos({ onOpenContact }) {
 
   const currentWhatsappText = selectedModalCourse
     ? (modalDuration === '8h'
-        ? `Hola Baluartalent & Co., tengo interés en el curso de 8 horas de "${selectedModalCourse.title}"`
-        : `Hola Baluartalent & Co., tengo interés en el curso de 40 horas de "${selectedModalCourse.title}"`)
+        ? `Hola BaluarTalent & Co., tengo interés en el curso de 8 horas de "${selectedModalCourse.title}"`
+        : `Hola BaluarTalent & Co., tengo interés en el curso de 40 horas de "${selectedModalCourse.title}"`)
     : '';
 
   return (
@@ -82,7 +82,7 @@ export default function Cursos({ onOpenContact }) {
 
           <h1>CATÁLOGO DE CURSOS</h1>
           <p className="subpage-subtitle">
-            Programas de formación especializada en modalidad virtual impartidos por el equipo de facilitadores de Baluartalent & Co.
+            Programas de formación especializada en modalidad virtual impartidos por el equipo de facilitadores de BaluarTalent & Co.
           </p>
         </div>
       </header>
@@ -100,9 +100,9 @@ export default function Cursos({ onOpenContact }) {
 
             <div className="star-banner-grid">
               <div className="star-banner-content">
-                <div className="star-banner-subtag">Acuerdo Ministerial MTDH-2026-049 &bull; Reforma MDT-2025-006</div>
+                <div className="star-banner-subtag">Acuerdo Ministerial MDT-2025-006 (Reforma MTDH-2026-049) &bull; Ecuador</div>
                 <h2 className="star-banner-title">
-                  Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MTDH-2026-049
+                  Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MDT-2025-006 (Reforma MTDH-2026-049)
                 </h2>
                 <p className="star-banner-lead">
                   Cumple con las nuevas reglas del Ministerio de Trabajo y Desarrollo Humano sin duplicar costos:
@@ -357,7 +357,7 @@ export default function Cursos({ onOpenContact }) {
                           <span className="compact-price-val">{course.data40h.price}</span>
                         </div>
                         <a
-                          href={`https://api.whatsapp.com/send?phone=593964196795&text=${encodeURIComponent(`Hola Baluartalent & Co., tengo interés en el curso de 40 horas de "${course.title}"`)}`}
+                          href={`https://api.whatsapp.com/send?phone=593964196795&text=${encodeURIComponent(`Hola BaluarTalent & Co., tengo interés en el curso de 40 horas de "${course.title}"`)}`}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="compact-whatsapp-btn btn-wa-40h"
@@ -384,7 +384,7 @@ export default function Cursos({ onOpenContact }) {
                           </div>
                         </div>
                         <a
-                          href={`https://api.whatsapp.com/send?phone=593964196795&text=${encodeURIComponent(`Hola Baluartalent & Co., tengo interés en el curso de 8 horas de "${course.title}"`)}`}
+                          href={`https://api.whatsapp.com/send?phone=593964196795&text=${encodeURIComponent(`Hola BaluarTalent & Co., tengo interés en el curso de 8 horas de "${course.title}"`)}`}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="compact-whatsapp-btn btn-wa-8h"
@@ -614,7 +614,7 @@ export default function Cursos({ onOpenContact }) {
                       <div className="instructor-info">
                         <span className="instructor-role-label">Docente Experto</span>
                         <h4 className="instructor-full-name">{selectedModalCourse.instructor}</h4>
-                        <p className="instructor-note">Especialista con amplia trayectoria corporativa y consultiva en Baluartalent & Co.</p>
+                        <p className="instructor-note">Especialista con amplia trayectoria corporativa y consultiva en BaluarTalent & Co.</p>
                       </div>
                     </div>
                   </div>
@@ -692,7 +692,7 @@ export default function Cursos({ onOpenContact }) {
               <span className="section-subtitle">METODOLOGÍA DE FORMACIÓN</span>
               <h2>Metodología y Acreditación del Aula Virtual</h2>
               <p style={{ maxWidth: '750px', margin: '1rem auto 0 auto', color: 'var(--text-muted)' }}>
-                Estructura de aprendizaje diseñada por Baluartalent & Co. para profesionales y organizaciones en modalidad virtual.
+                Estructura de aprendizaje diseñada por BaluarTalent & Co. para profesionales y organizaciones en modalidad virtual.
               </p>
             </div>
 
@@ -751,7 +751,7 @@ export default function Cursos({ onOpenContact }) {
                   </svg>
                 </div>
                 <h4>Certificado de Aprobación</h4>
-                <p>Certificación emitida por Baluartalent & Co. con código de registro, verificación curricular y respaldo profesional.</p>
+                <p>Certificación emitida por BaluarTalent & Co. con código de registro, verificación curricular y respaldo profesional.</p>
               </div>
             </div>
           </div>

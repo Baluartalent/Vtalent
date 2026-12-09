@@ -22,7 +22,7 @@ export default function ContactModal({ isOpen, onClose }) {
           Email: formData.email,
           "Teléfono / WhatsApp": formData.phone,
           Mensaje: formData.message,
-          _subject: "Nuevo lead de contacto - Baluartalent"
+          _subject: "Nuevo lead de contacto - BaluarTalent"
         })
       });
       

@@ -42,7 +42,7 @@ export default function Footer() {
         {/* Footer Top WhatsApp Banner */}
         <div id="footer-contacto" className="footer-top">
           <h3>¿Necesitas asesoría en Recursos Humanos? Estamos para ayudarte.</h3>
-          <a href="https://api.whatsapp.com/send?phone=593964196795&text=Hola%20Baluartalent%20%26%20Co.,%20quisiera%20saber%20m%C3%A1s%20sobre%20sus%20servicios%20de%20RRHH" className="btn btn-primary" target="_blank" rel="noopener noreferrer" style={{ background: '#25D366', boxShadow: '0 4px 15px rgba(37, 211, 102, 0.4)' }}>
+          <a href="https://api.whatsapp.com/send?phone=593964196795&text=Hola%20BaluarTalent%20%26%20Co.,%20quisiera%20saber%20m%C3%A1s%20sobre%20sus%20servicios%20de%20RRHH" className="btn btn-primary" target="_blank" rel="noopener noreferrer" style={{ background: '#25D366', boxShadow: '0 4px 15px rgba(37, 211, 102, 0.4)' }}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ fill: 'currentColor' }}>
               <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
             </svg>
@@ -56,10 +56,10 @@ export default function Footer() {
           {/* Brand & Description */}
           <div className="footer-brand">
             <div style={{ display: 'flex', alignItems: 'center', marginBottom: '1.5rem' }}>
-              <img src="/logo.png?v=2" alt="Baluartalent & Co." width="579" height="144" loading="lazy" decoding="async" style={{ height: '52px', width: 'auto', objectFit: 'contain' }} />
+              <img src="/logo.png?v=2" alt="BaluarTalent & Co." width="579" height="144" loading="lazy" decoding="async" style={{ height: '52px', width: 'auto', objectFit: 'contain' }} />
             </div>
             <p>
-              Baluartalent & Co. Consultoría Integral es la consultora de Recursos Humanos de referencia en Quito, Ecuador. Potenciamos la productividad y el clima laboral de tu organización con soluciones a la medida.
+              BaluarTalent & Co. Consultoría Integral es la consultora de Recursos Humanos de referencia en Quito, Ecuador. Potenciamos la productividad y el clima laboral de tu organización con soluciones a la medida.
             </p>
             <div className="social-links">
               {/* LinkedIn */}
@@ -142,7 +142,7 @@ export default function Footer() {
 
         {/* Footer Bottom copyright */}
         <div className="footer-bottom">
-          <p>© 2026 Baluartalent & Co. Consultoría Integral. Todos los derechos reservados. Quito, Ecuador.</p>
+          <p>© 2026 BaluarTalent & Co. Consultoría Integral. Todos los derechos reservados. Quito, Ecuador.</p>
           <div style={{ display: 'flex', gap: '1rem' }}>
             <a href="/politica-de-privacidad" onClick={(e) => handleNav(e, '/politica-de-privacidad')} style={{ color: 'var(--text-muted)' }}>Política de Privacidad</a>
             <span style={{ color: 'var(--border-light)' }}>|</span>

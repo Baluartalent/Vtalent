@@ -40,7 +40,7 @@ export default function Hero() {
         <div className="hero-content">
           <span className="subtitle">PROPUESTA DE CONSULTORÍA INTEGRAL</span>
           <h1>
-            <span className="hero-title-line">Baluartalent</span>
+            <span className="hero-title-line">BaluarTalent</span>
           </h1>
           <div className="hero-slogan">
             Su aliado estratégico, el baluarte de su talento

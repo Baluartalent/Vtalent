@@ -23,7 +23,7 @@ export default function NuestrosLideres() {
           <div className="section-intro" style={{ marginBottom: '2.5rem', maxWidth: '800px' }}>
             <h2>Nuestra Dirección Estratégica</h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '1rem', fontWeight: '400', lineHeight: '1.6' }}>
-              El equipo de Baluartalent & Co. está integrado por profesionales especializados en Dirección Estratégica de Recursos Humanos, Capacitación Continua y Legislación Laboral. Con amplia trayectoria corporativa liderando áreas de Talento Humano en sectores multisectoriales, combinan la visión del negocio con metodologías ágiles para blindar y potenciar su capital humano.
+              El equipo de BaluarTalent & Co. está integrado por profesionales especializados en Dirección Estratégica de Recursos Humanos, Capacitación Continua y Legislación Laboral. Con amplia trayectoria corporativa liderando áreas de Talento Humano en sectores multisectoriales, combinan la visión del negocio con metodologías ágiles para blindar y potenciar su capital humano.
             </p>
           </div>
 

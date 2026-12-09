@@ -43,7 +43,7 @@ export default function CapacitacionCorporativa() {
     {
       num: '04',
       title: 'Evaluación del Impacto y Certificación',
-      desc: 'Medición posterior de la aplicación práctica de lo aprendido y entrega de certificaciones corporativas respaldadas por Baluartalent.',
+      desc: 'Medición posterior de la aplicación práctica de lo aprendido y entrega de certificaciones corporativas respaldadas por BaluarTalent.',
       colorClass: 'node-amber',
       icon: (
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -76,7 +76,7 @@ export default function CapacitacionCorporativa() {
           <div className="section-intro" style={{ marginBottom: '4rem', maxWidth: '900px', textAlign: 'center', marginLeft: 'auto', marginRight: 'auto' }}>
             <h2>Formación Estratégica Adaptada a los Retos de su Empresa</h2>
             <p className="lead-text" style={{ color: 'var(--text-muted)', marginTop: '1.5rem', textAlign: 'center', fontSize: '1.15rem', fontWeight: '500', lineHeight: '1.7' }}>
-              En <strong>Baluartalent & Co.</strong> creamos experiencias de aprendizaje transformadoras que elevan las capacidades de su equipo humano. Desarrollamos programas formativos prácticos, innovadores y directamente alineados con las metas de negocio.
+              En <strong>BaluarTalent & Co.</strong> creamos experiencias de aprendizaje transformadoras que elevan las capacidades de su equipo humano. Desarrollamos programas formativos prácticos, innovadores y directamente alineados con las metas de negocio.
             </p>
           </div>
 

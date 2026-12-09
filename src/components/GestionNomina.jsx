@@ -77,7 +77,7 @@ export default function GestionNomina() {
           <div className="section-intro" style={{ marginBottom: '4rem', maxWidth: '900px', textAlign: 'center', marginLeft: 'auto', marginRight: 'auto' }}>
             <h2>Garantía de Precisión, Puntualidad y Eficiencia Operativa</h2>
             <p className="lead-text" style={{ color: 'var(--text-muted)', marginTop: '1.5rem', textAlign: 'center', fontSize: '1.15rem', fontWeight: '500', lineHeight: '1.7' }}>
-              En <strong>Baluartalent & Co.</strong> transformamos la administración de nómina en un proceso seguro, transparente y sin fricciones. Asumimos el procesamiento integral de su plantilla para que su gerencia se concentre en el núcleo de su negocio, eliminando contingencias legales y errores financieros.
+              En <strong>BaluarTalent & Co.</strong> transformamos la administración de nómina en un proceso seguro, transparente y sin fricciones. Asumimos el procesamiento integral de su plantilla para que su gerencia se concentre en el núcleo de su negocio, eliminando contingencias legales y errores financieros.
             </p>
           </div>
 
@@ -97,7 +97,7 @@ export default function GestionNomina() {
 
           {/* Business Benefits Highlight (Trust Matrix) */}
           <div className="payroll-benefits-matrix">
-            <h3>¿Por qué externalizar la nómina con Baluartalent?</h3>
+            <h3>¿Por qué externalizar la nómina con BaluarTalent?</h3>
             <div className="payroll-benefits-grid">
               <div className="payroll-benefit-item">
                 <h4>🔒 Confidencialidad Absoluta</h4>

@@ -68,7 +68,7 @@ export async function verifyCertificateByCode(codigo) {
       durationText: data.horas_texto || (data.horas ? `${data.horas} Horas Académicas` : ''),
       executionDates: data.fechas || '',
       issueDate: data.fecha_emision || '',
-      institution: data.emisor || 'Baluartalent & Co. Consultoría Integral',
+      institution: data.emisor || 'BaluarTalent & Co. Consultoría Integral',
       signatory,
       signatoryRole,
       fullSignatory,

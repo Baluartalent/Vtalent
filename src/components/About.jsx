@@ -12,10 +12,10 @@ export default function About() {
         <div className="about-content">
           <span className="section-subtitle">SOBRE NOSOTROS</span>
           <h2 className="about-title">
-            Baluartalent & Co. ofrece consultoría integral en Talento Humano.
+            BaluarTalent & Co. ofrece consultoría integral en Talento Humano.
           </h2>
           <p className="about-text">
-            En Baluartalent & Co. entendemos que el éxito empresarial se fundamenta en las personas. 
+            En BaluarTalent & Co. entendemos que el éxito empresarial se fundamenta en las personas. 
             Somos una firma consultora integral especializada en Talento Humano. Alineamos su capital 
             humano con los objetivos del negocio para transformar la gestión de recursos humanos en una 
             ventaja competitiva sostenible, asegurando innovación y resultados medibles.
@@ -70,7 +70,7 @@ export default function About() {
           <div className="about-image-wrapper">
             <img 
               src="/hero_recruitment.png" 
-              alt="Gestión de Talento Humano y Consultoría - Baluartalent & Co." 
+              alt="Gestión de Talento Humano y Consultoría - BaluarTalent & Co." 
               className="about-image"
               loading="lazy"
             />

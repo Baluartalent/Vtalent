@@ -1,6 +1,6 @@
 export default function IgualdadSalarial({ onOpenContact }) {
   const whatsappMessage = encodeURIComponent(
-    'Hola Baluartalent & Co., deseo solicitar asesoría y una cotización corporativa para la Capacitación Obligatoria de Igualdad Salarial (Acuerdo Ministerial MTDH-2026-049) y el reporte en el SUT para nuestra empresa.'
+    'Hola BaluarTalent & Co., deseo solicitar asesoría y una cotización corporativa para la Capacitación Obligatoria de Igualdad Salarial (Acuerdo Ministerial MDT-2025-006 - Reforma MTDH-2026-049) y el reporte en el SUT para nuestra empresa.'
   );
 
   const faqs = [
@@ -96,7 +96,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
           <nav className="breadcrumbs" aria-label="Ruta de navegación">
             <a href="/">Inicio</a> <span aria-hidden="true">&gt;</span>{' '}
             <a href="/cursos">Cursos</a> <span aria-hidden="true">&gt;</span>{' '}
-            <span className="current" aria-current="page">Capacitación Igualdad Salarial MTDH-2026-049</span>
+            <span className="current" aria-current="page">Capacitación Igualdad Salarial MDT-2025-006 (Reforma MTDH-2026-049)</span>
           </nav>
 
           <div className="igualdad-hero-grid">
@@ -109,7 +109,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
               </div>
 
               <h1 className="igualdad-hero-title" style={{ color: '#ffffff', WebkitTextFillColor: '#ffffff', background: 'none' }}>
-                Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MTDH-2026-049
+                Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MDT-2025-006 (Reforma MTDH-2026-049)
               </h1>
 
               <p className="igualdad-hero-lead">
@@ -207,7 +207,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
                 </div>
 
                 <ul className="hero-card-checkpoints">
-                  <li>✔ Alineado al Acuerdo MTDH-2026-049 y MDT-2025-006</li>
+                  <li>✔ Alineado al Acuerdo MDT-2025-006 (Reforma MTDH-2026-049)</li>
                   <li>✔ Carga flexible de 10 a 40 horas con convalidación</li>
                   <li>✔ Cobertura: nómina, representante legal y directorio</li>
                   <li>✔ Informe consolidado de asistencia para carga en SUT</li>
@@ -393,7 +393,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
               <div className="modality-icon" aria-hidden="true">🎙️</div>
               <h3>Virtual Sincrónica o Híbrida (En Vivo)</h3>
               <p>
-                Sesiones interactivas en tiempo real por Zoom/Teams dictadas por consultores senior de Baluartalent, combinables con trabajo autónomo para optimizar el tiempo de equipos y directorios.
+                Sesiones interactivas en tiempo real por Zoom/Teams dictadas por consultores senior de BaluarTalent, combinables con trabajo autónomo para optimizar el tiempo de equipos y directorios.
               </p>
               <ul className="modality-perks">
                 <li>✔ Interacción directa con abogados laborales</li>
@@ -468,7 +468,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
                       <div className="deliv-icon" aria-hidden="true">📜</div>
                       <div>
                         <strong>Certificados Individuales con Validación Digital</strong>
-                        <p>Con código único verificable en línea para el 100% de participantes aprobados, acreditando las horas académicas bajo el Acuerdo MTDH-2026-049 / MDT-2025-006.</p>
+                        <p>Con código único verificable en línea para el 100% de participantes aprobados, acreditando las horas académicas bajo el Acuerdo MDT-2025-006 (Reforma MTDH-2026-049).</p>
                       </div>
                     </div>
                     <div className="deliverable-row">
@@ -519,7 +519,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
         <div className="container" style={{ maxWidth: '900px' }}>
           <div className="section-title text-center">
             <span className="subtitle">RESOLUCIÓN DE DUDAS FRECUENTES</span>
-            <h2 id="faq-heading">Preguntas Frecuentes sobre el Acuerdo MTDH-2026-049</h2>
+            <h2 id="faq-heading">Preguntas Frecuentes sobre el Acuerdo MDT-2025-006 (Reforma MTDH-2026-049)</h2>
             <p className="section-desc">
               Todo lo que Talento Humano y Gerencia Legal deben saber sobre la prórroga, convalidación de horas y carga de respaldos en el SUT.
             </p>

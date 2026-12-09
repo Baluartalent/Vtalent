@@ -128,7 +128,7 @@ export default function VerificarCertificado({ onOpenContact }) {
 
           <h1>CONSULTA Y VALIDACIÓN DE CERTIFICADOS</h1>
           <p className="subpage-subtitle">
-            Verifique la autenticidad y registro académico de los certificados de capacitación continua emitidos por Baluartalent &amp; Co.
+            Verifique la autenticidad y registro académico de los certificados de capacitación continua emitidos por BaluarTalent &amp; Co.
           </p>
         </div>
       </header>
@@ -222,7 +222,7 @@ export default function VerificarCertificado({ onOpenContact }) {
                 </div>
                 <div className="cert-auth-texts">
                   <h4>CERTIFICADO AUTÉNTICO Y REGISTRADO</h4>
-                  <p>Este documento ha sido verificado con éxito en la base de datos oficial de Baluartalent &amp; Co. Consultoría Integral.</p>
+                  <p>Este documento ha sido verificado con éxito en la base de datos oficial de BaluarTalent &amp; Co. Consultoría Integral.</p>
                 </div>
                 <div className="cert-auth-seal-pill">
                   <span>ESTADO: {selectedResult.status || 'VÁLIDO'}</span>
@@ -233,7 +233,7 @@ export default function VerificarCertificado({ onOpenContact }) {
               <div className="cert-replica-card">
                 <div className="cert-replica-top-bar">
                   <div className="cert-replica-brand">
-                    <img src="/logo.png?v=2" alt="Baluartalent & Co." width="579" height="144" decoding="async" className="cert-replica-logo" />
+                    <img src="/logo.png?v=2" alt="BaluarTalent & Co." width="579" height="144" decoding="async" className="cert-replica-logo" />
                   </div>
                   <div className="cert-replica-header-texts">
                     <span className="cert-replica-tag-label">CERTIFICADO DE</span>
@@ -399,7 +399,7 @@ export default function VerificarCertificado({ onOpenContact }) {
                   Intentar con otro código
                 </button>
                 <a
-                  href="https://api.whatsapp.com/send?phone=593964196795&text=Hola%20Baluartalent%20%26%20Co.,%20tengo%20una%20consulta%20sobre%20la%20validaci%C3%B3n%20de%20mi%20certificado"
+                  href="https://api.whatsapp.com/send?phone=593964196795&text=Hola%20BaluarTalent%20%26%20Co.,%20tengo%20una%20consulta%20sobre%20la%20validaci%C3%B3n%20de%20mi%20certificado"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary"

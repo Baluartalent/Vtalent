@@ -73,7 +73,7 @@ export default function ModeloDesarrollo() {
           <div className="section-intro" style={{ marginBottom: '5rem', maxWidth: '900px', textAlign: 'center', marginLeft: 'auto', marginRight: 'auto' }}>
             <h2>Metodología de Consultoría a la Medida</h2>
             <p className="lead-text" style={{ color: 'var(--text-muted)', marginTop: '1.5rem', textAlign: 'center', fontSize: '1.2rem', fontWeight: '500', lineHeight: '1.7' }}>
-              Baluartalent & Co. estructura su modelo de desarrollo en cuatro fases de ejecución integrales, garantizando calidad, orden y efectividad en cada intervención organizacional.
+              BaluarTalent & Co. estructura su modelo de desarrollo en cuatro fases de ejecución integrales, garantizando calidad, orden y efectividad en cada intervención organizacional.
             </p>
           </div>
 

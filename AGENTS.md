@@ -13,7 +13,7 @@ Estas reglas aplican a toda modificación dentro de `Vtalent/`.
   - Brand Indigo: `#4451C5` / `#2A327B`
   - Dark sections: `#0A2647` / `#0D3054`
   - Tipografías: `'Poppins', 'Inter', sans-serif` (headings) y `'DM Sans', 'Inter', sans-serif` (body).
-- **Favicon oficial:** `public/favicon_final.png` (y copia `public/favicon.png`) referenciado en `index.html`.
+- **Logo y Favicon oficiales:** `public/logo.png` (`579x144`, ~10 KB), `public/favicon-32x32.png`, `public/favicon.png` (`192x192`) y `public/apple-touch-icon.png` (`180x180`) referenciados en `index.html`.
 
 ## 2. Reglas de Contenido y UX
 - **No duplicar programas insignia:** Si un curso corporativo B2B tiene banner destacado en `src/components/Cursos.jsx` y landing propia (ej. `/capacitacion-igualdad-salarial`), no repetirlo como tarjeta dentro de `src/data/coursesData.js`.

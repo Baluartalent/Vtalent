@@ -142,10 +142,15 @@ export default function Navbar({ onOpenContact }) {
         <div className="container middle-bar-container">
           <a href="/" className="logo" onClick={(e) => navigateTo(e, '/')}>
             <img 
-              src="/logo.png" 
+              src="/logo.png?v=2" 
               alt="BALUARTALENT & Co." 
+              width="579"
+              height="144"
+              fetchPriority="high"
+              decoding="async"
               style={{ 
                 height: scrolled ? '46px' : '56px', 
+                width: 'auto',
                 transition: 'height 0.3s ease', 
                 objectFit: 'contain' 
               }} 

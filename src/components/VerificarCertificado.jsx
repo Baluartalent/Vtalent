@@ -233,7 +233,7 @@ export default function VerificarCertificado({ onOpenContact }) {
               <div className="cert-replica-card">
                 <div className="cert-replica-top-bar">
                   <div className="cert-replica-brand">
-                    <img src="/logo.png" alt="BALUARTALENT & Co." className="cert-replica-logo" />
+                    <img src="/logo.png?v=2" alt="BALUARTALENT & Co." width="579" height="144" decoding="async" className="cert-replica-logo" />
                   </div>
                   <div className="cert-replica-header-texts">
                     <span className="cert-replica-tag-label">CERTIFICADO DE</span>

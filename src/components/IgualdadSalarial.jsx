@@ -1,6 +1,6 @@
 export default function IgualdadSalarial({ onOpenContact }) {
   const whatsappMessage = encodeURIComponent(
-    'Hola BALUARTALENT & Co., deseo solicitar asesoría y una cotización corporativa para la Capacitación Obligatoria de Igualdad Salarial (Acuerdo Ministerial MTDH-2026-049) y el reporte en el SUT para nuestra empresa.'
+    'Hola Baluartalent & Co., deseo solicitar asesoría y una cotización corporativa para la Capacitación Obligatoria de Igualdad Salarial (Acuerdo Ministerial MTDH-2026-049) y el reporte en el SUT para nuestra empresa.'
   );
 
   const faqs = [
@@ -393,7 +393,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
               <div className="modality-icon" aria-hidden="true">🎙️</div>
               <h3>Virtual Sincrónica o Híbrida (En Vivo)</h3>
               <p>
-                Sesiones interactivas en tiempo real por Zoom/Teams dictadas por consultores senior de BALUARTALENT, combinables con trabajo autónomo para optimizar el tiempo de equipos y directorios.
+                Sesiones interactivas en tiempo real por Zoom/Teams dictadas por consultores senior de Baluartalent, combinables con trabajo autónomo para optimizar el tiempo de equipos y directorios.
               </p>
               <ul className="modality-perks">
                 <li>✔ Interacción directa con abogados laborales</li>

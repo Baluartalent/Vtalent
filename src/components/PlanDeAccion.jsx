@@ -74,7 +74,7 @@ export default function PlanDeAccion() {
           <div className="section-intro" style={{ marginBottom: '5rem', maxWidth: '900px', textAlign: 'center', marginLeft: 'auto', marginRight: 'auto' }}>
             <h2>Metodología de Consultoría: Paso a Paso</h2>
             <p className="lead-text" style={{ color: 'var(--text-muted)', marginTop: '1.5rem', textAlign: 'center', fontSize: '1.2rem', fontWeight: '500', lineHeight: '1.7' }}>
-              Para presentar su metodología de trabajo de forma comercial y profesional, BALUARTALENT & Co. realiza el proceso de consultoría en una estructura de cuatro fases consecutivas.
+              Para presentar su metodología de trabajo de forma comercial y profesional, Baluartalent & Co. realiza el proceso de consultoría en una estructura de cuatro fases consecutivas.
             </p>
           </div>
 

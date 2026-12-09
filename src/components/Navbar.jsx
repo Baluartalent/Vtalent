@@ -143,7 +143,7 @@ export default function Navbar({ onOpenContact }) {
           <a href="/" className="logo" onClick={(e) => navigateTo(e, '/')}>
             <img 
               src="/logo.png?v=2" 
-              alt="BALUARTALENT & Co." 
+              alt="Baluartalent & Co." 
               width="579"
               height="144"
               fetchPriority="high"

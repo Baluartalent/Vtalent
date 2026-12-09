@@ -75,7 +75,7 @@ export default function AsesoriaJuridica() {
           <div className="section-intro" style={{ marginBottom: '4rem', maxWidth: '900px', textAlign: 'center', marginLeft: 'auto', marginRight: 'auto' }}>
             <h2>Blindaje Corporativo y Respaldo Experto</h2>
             <p className="lead-text" style={{ color: 'var(--text-muted)', marginTop: '1.5rem', textAlign: 'center', fontSize: '1.15rem', fontWeight: '500', lineHeight: '1.7' }}>
-              En <strong>BALUARTALENT & Co.</strong> brindamos asesoría jurídico-laboral estratégica diseñada para proteger los intereses corporativos de su empresa, garantizando que cada decisión en materia de talento humano cuente con un sólido marco de seguridad jurídica.
+              En <strong>Baluartalent & Co.</strong> brindamos asesoría jurídico-laboral estratégica diseñada para proteger los intereses corporativos de su empresa, garantizando que cada decisión en materia de talento humano cuente con un sólido marco de seguridad jurídica.
             </p>
           </div>
 

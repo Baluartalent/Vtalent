@@ -36,7 +36,7 @@ export default function PoliticaPrivacidad() {
             boxShadow: 'var(--shadow-premium)'
           }}>
             <p style={{ fontSize: '1.05rem', lineHeight: '1.7', color: 'var(--text-main)' }}>
-              En <strong>BALUARTALENT &amp; Co. Consultoría Integral</strong> (en adelante, "<strong>BALUARTALENT</strong>", "nosotros" o "nuestro"), respetamos profundamente su privacidad y estamos plenamente comprometidos con la protección de sus datos personales. La presente Política de Privacidad describe cómo recopilamos, utilizamos, almacenamos, protegemos y compartimos su información cuando visita nuestro sitio web oficial (<a href="https://baluartalent.com" style={{ color: 'var(--primary)', fontWeight: '600' }}>baluartalent.com</a>), interactúa con nuestras campañas publicitarias o solicita información sobre nuestros servicios de Recursos Humanos, Selección de Personal, Gestión de Nómina y Capacitación Corporativa.
+              En <strong>Baluartalent &amp; Co. Consultoría Integral</strong> (en adelante, "<strong>Baluartalent</strong>", "nosotros" o "nuestro"), respetamos profundamente su privacidad y estamos plenamente comprometidos con la protección de sus datos personales. La presente Política de Privacidad describe cómo recopilamos, utilizamos, almacenamos, protegemos y compartimos su información cuando visita nuestro sitio web oficial (<a href="https://baluartalent.com" style={{ color: 'var(--primary)', fontWeight: '600' }}>baluartalent.com</a>), interactúa con nuestras campañas publicitarias o solicita información sobre nuestros servicios de Recursos Humanos, Selección de Personal, Gestión de Nómina y Capacitación Corporativa.
             </p>
             <p style={{ fontSize: '0.98rem', lineHeight: '1.7', color: 'var(--text-muted)', marginTop: '1rem' }}>
               Este documento ha sido estructurado en cumplimiento con la <strong>Ley Orgánica de Protección de Datos Personales del Ecuador (LOPDP)</strong>, así como con los estándares internacionales exigidos por plataformas de publicidad digital como <strong>Meta Platforms Inc. (Facebook / Instagram Ads)</strong> y <strong>LinkedIn Ads</strong>.
@@ -56,7 +56,7 @@ export default function PoliticaPrivacidad() {
               lineHeight: '1.8'
             }}>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-                <li><strong>Razón Comercial:</strong> BALUARTALENT &amp; Co. Consultoría Integral</li>
+                <li><strong>Razón Comercial:</strong> Baluartalent &amp; Co. Consultoría Integral</li>
                 <li><strong>Ubicación:</strong> Av. Naciones Unidas E2-30 - entre Iñaquito y Núñez de Vela. Edificio METROPOLITAN, Piso 4, Oficina 413. Quito, Ecuador.</li>
                 <li><strong>Teléfono de Contacto:</strong> (+593) 2 3617038 / (+593) 964196795</li>
                 <li><strong>Correo Electrónico de Privacidad:</strong> <a href="mailto:info@baluartalent.com" style={{ color: 'var(--primary)', fontWeight: '600' }}>info@baluartalent.com</a></li>
@@ -157,7 +157,7 @@ export default function PoliticaPrivacidad() {
                 Garantía de No Comercialización:
               </p>
               <p style={{ fontSize: '0.95rem', color: 'var(--text-main)' }}>
-                <strong>BALUARTALENT &amp; Co. NO vende, alquila, comercializa ni cede sus datos personales a terceros</strong> para fines ajenos a los servicios aquí descritos. Únicamente transferimos datos a proveedores de servicios tecnológicos (como servicios de hosting y procesadores de correo) bajo estrictos acuerdos de confidencialidad y medidas de seguridad.
+                <strong>Baluartalent &amp; Co. NO vende, alquila, comercializa ni cede sus datos personales a terceros</strong> para fines ajenos a los servicios aquí descritos. Únicamente transferimos datos a proveedores de servicios tecnológicos (como servicios de hosting y procesadores de correo) bajo estrictos acuerdos de confidencialidad y medidas de seguridad.
               </p>
             </div>
           </div>
@@ -214,7 +214,7 @@ export default function PoliticaPrivacidad() {
               <span style={{ color: 'var(--primary)', fontWeight: '800' }}>8.</span> Modificaciones a esta Política
             </h2>
             <p style={{ lineHeight: '1.7', color: 'var(--text-main)' }}>
-              BALUARTALENT &amp; Co. se reserva el derecho de modificar o actualizar periódicamente esta Política de Privacidad para adecuarla a novedades normativas, jurisprudenciales o tecnológicas. Cualquier cambio será publicado de forma inmediata en esta misma página web con la indicación de la fecha de última actualización.
+              Baluartalent &amp; Co. se reserva el derecho de modificar o actualizar periódicamente esta Política de Privacidad para adecuarla a novedades normativas, jurisprudenciales o tecnológicas. Cualquier cambio será publicado de forma inmediata en esta misma página web con la indicación de la fecha de última actualización.
             </p>
           </div>
 

@@ -11,11 +11,14 @@ export default function Clients() {
       logoInitials: 'MQ'
     },
     {
-      name: 'Semeg Cia. Ltda.',
-      category: 'Servicios de Oil & Gas · Quito, Ecuador',
-      services: 'Gestión de Nómina y Capacitación',
-      text: 'Empresa en servicios petroleros, clasificada como Gran Contribuyente. Proveemos gestión integral de nómina bajo normativa IESS, MDT y SRI para sus operaciones de campo y oficina. Implementamos programas de capacitación técnica especializada para fortalecer las competencias de sus equipos operativos en entornos de alta exigencia.',
-      logoInitials: 'SM'
+      name: 'Capacitaciones de Igualdad Salarial (2025 – 2026)',
+      category: 'Empresas de 10 a 100 colaboradores · Ecuador',
+      services: 'Igualdad Salarial MDT-2025-006 · Presencial, Sincrónica, Asincrónica y Mixta',
+      text: [
+        'Durante 2025 y 2026 ejecutamos programas corporativos de capacitación obligatoria en Igualdad Salarial (Acuerdo Ministerial MDT-2025-006) para organizaciones de entre 10 y 100 colaboradores, acompañando a empresas como Grupo Granja, IMPROREP, METAIN, Tecnoaustral y Grupo Zambrano.',
+        'Adaptamos cada implementación a la realidad operativa de cada compañía mediante modalidades presencial, sincrónica, asincrónica y mixta, garantizando cobertura total, certificados digitales verificables y evidencias listas para el reporte ante el Ministerio.'
+      ],
+      logoInitials: 'IS'
     },
     {
       name: 'ICESA S.A.',

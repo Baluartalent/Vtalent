@@ -70,7 +70,7 @@ export default function About() {
           <div className="about-image-wrapper">
             <img 
               src="/hero_recruitment.png" 
-              alt="Gestión de Talento Humano y Consultoría - BALUARTALENT & Co." 
+              alt="Gestión de Talento Humano y Consultoría - Baluartalent & Co." 
               className="about-image"
               loading="lazy"
             />

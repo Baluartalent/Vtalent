@@ -1,5 +1,5 @@
 /**
- * CATÁLOGO DE CURSOS - BALUARTALENT & CO.
+ * CATÁLOGO DE CURSOS - Baluartalent & CO.
  * Estructura académica formal: 10 cursos en modalidad virtual de 40 horas académicas y 8 horas intensivas.
  */
 

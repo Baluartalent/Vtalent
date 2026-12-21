@@ -392,7 +392,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
             <span className="subtitle">NUEVO ARTÍCULO 3 &bull; 5 EJES OBLIGATORIOS (10 A 40 HORAS)</span>
             <h2 id="temario-heading">Estructura Académica del Programa: Literales a), b), c), d) y e)</h2>
             <p className="section-desc" style={{ maxWidth: '860px', textAlign: 'left', margin: '0 0 1.5rem 0' }}>
-              Actualizamos nuestro temario a los <strong>cinco literales obligatorios</strong> del nuevo Artículo 3, incorporando el <strong>nuevo literal d)</strong> (igualdad de oportunidades, inclusión laboral y conciliación laboral-familiar) y reubicando el trabajo de igual valor en el <strong>literal e)</strong>. Disponible en formato integral (40 horas) o modular/complementario (10 a 20 horas) si tu empresa convalida horas previas bajo el Art. 3.1.
+              Nuestro programa, en todas sus modalidades (asincrónica, sincrónica y virtual), cumple íntegramente con la normativa vigente y la reforma del Acuerdo Ministerial MTDH-2026-049.
             </p>
           </div>
 

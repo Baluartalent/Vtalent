@@ -3,84 +3,145 @@ export default function IgualdadSalarial({ onOpenContact }) {
     'Hola BaluarTalent & Co., deseo solicitar asesoría y una cotización corporativa para la Capacitación Obligatoria de Igualdad Salarial (Acuerdo Ministerial MDT-2025-006 - Reforma MTDH-2026-049) y el reporte en el SUT para nuestra empresa.'
   );
 
-  const faqs = [
+  const comparisonRows = [
     {
-      q: '¿Qué es el Acuerdo Ministerial Nro. MTDH-2026-049?',
-      a: 'Es la reforma expedida el 30 de noviembre de 2026 por el Ministerio de Trabajo y Desarrollo Humano que actualiza el Reglamento de la Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres (reformando el MDT-2025-006 y derogando el MDT-2025-185). Define una carga anual de 10 a 40 horas, permite convalidar horas de otras capacitaciones laborales de género y amplía los plazos de reporte en el SUT.'
+      aspect: 'Carga horaria anual',
+      before: 'Al menos 40 horas fijas anuales.',
+      after: 'Mínimo 10 y máximo 40 horas anuales, según planificación.'
     },
     {
-      q: '¿Quiénes están obligados a recibir esta capacitación?',
-      a: 'Todos los empleadores del sector privado, instituciones del Estado y empresas públicas en Ecuador. En el sector privado, la formación es obligatoria sin excepción para toda la nómina, incluyendo expresamente al representante legal y a los miembros del directorio. En el sector público aplica a todos los obreros y servidores, incluida la máxima autoridad o su delegado.'
+      aspect: 'Modalidades',
+      before: 'Presencial, virtual o mixta.',
+      after: 'Continua, virtual, presencial o híbrida; sincrónica o asincrónica.'
     },
     {
-      q: '¿Cómo cumplir sin duplicar costos ni tiempo del personal (convalidación de horas)?',
-      a: 'Las horas de capacitación y sensibilización ya dictadas durante el año en Planes de Igualdad o en el Protocolo de Prevención de la Discriminación, Violencia y Acoso Laboral sí suman para cumplir este requisito, siempre que cubran los ejes temáticos de ley y cuenten con respaldo. Puedes convalidar esas horas y completar con nosotros únicamente lo faltante dentro del rango de 10 a 40 horas anuales.'
+      aspect: 'Temas obligatorios (Art. 3)',
+      before: 'Cuatro ejes temáticos (derechos laborales, género, violencia y trabajo de igual valor).',
+      after: 'Cinco literales: se agrega el literal d) (igualdad de oportunidades, inclusión laboral y conciliación laboral-familiar) y trabajo de igual valor pasa al literal e).'
     },
     {
-      q: '¿Cuáles son los nuevos plazos de reporte en el SUT y para Planes de Igualdad?',
-      a: 'El Acuerdo MTDH-2026-049 amplió el reporte de capacitaciones de Igualdad Salarial en el SUT hasta el 31 de enero de 2027 (para el cumplimiento del año 2025) y hasta el 28 de febrero de 2027 (para el cumplimiento del año 2026). Adicionalmente, mediante el Acuerdo MDT-2025-184, las empresas privadas con 50 o más trabajadores tienen hasta el 31 de diciembre de 2026 para registrar sus Planes de Igualdad en el SUT.'
+      aspect: 'Capacitación concurrente',
+      before: 'No estaba regulada.',
+      after: 'Nuevo Art. 3.1: se computan horas ejecutadas por Planes de Igualdad y Protocolos de Prevención de Acoso si cubren los literales a), b), c) y d).'
     },
     {
-      q: '¿Cuál es la sanción por incumplir con la capacitación o el reporte?',
-      a: 'El Ministerio podrá verificar el cumplimiento de oficio. En el sector privado (Código del Trabajo, art. 42 numeral 36), la omisión constituye una infracción laboral grave sancionable con multas tras inspección de trabajo conforme al Acuerdo Ministerial MDT-2023-140 o norma sancionatoria vigente. En entidades públicas (LOSEP), se inicia un proceso disciplinario contra el funcionario responsable.'
+      aspect: 'Sanción por incumplimiento (Art. 6)',
+      before: 'Remisión general a la normativa vigente.',
+      after: 'Código del Trabajo: infracción grave (Art. 42, num. 36), sancionada conforme al MDT-2023-140. Sector público (LOSEP): proceso disciplinario.'
     },
     {
-      q: '¿Qué entregables y certificados recibe la empresa para cargar en el SUT?',
-      a: 'Entregamos: 1) Certificados individuales con código único verificable en línea y respaldo normativo (MTDH-2026-049 / MDT-2025-006) para cada participante aprobado (nota mínima 70/100) y 2) Informe técnico consolidado de gestión, asistencia y trazabilidad LMS incluyendo nómina, representante legal y directorio.'
+      aspect: 'Verificación y certificación (Art. 9)',
+      before: 'Solo por postulación del empleador.',
+      after: 'El Ministerio puede verificar de oficio. El Director Regional de Trabajo y Servicio Público emite la certificación.'
+    },
+    {
+      aspect: 'Plazos de reporte en el SUT',
+      before: 'Plazo especial hasta el 30 de noviembre de 2026 (MDT-2025-185, derogado).',
+      after: 'Período 2025: hasta el 31 de enero de 2027. Período 2026: hasta el 28 de febrero de 2027.'
     }
   ];
 
   const modules = [
     {
-      number: 'Módulo 1',
-      title: 'Marco Legal, Derechos Laborales y Reforma MTDH-2026-049',
-      objective: 'Comprender la Ley Orgánica para la Igualdad Salarial, el Acuerdo MDT-2025-006 y las nuevas reglas del Acuerdo MTDH-2026-049.',
-      desc: 'Derechos y obligaciones laborales de mujeres y hombres, Convenios OIT 100 y 111, carga horaria reglamentaria (10 a 40 horas), convalidación de horas previas, obligaciones del representante legal y directorio, y carga de evidencias en el SUT.'
+      number: 'Módulo 1 · Literal a)',
+      tag: 'Actualizado',
+      title: 'Derechos y Obligaciones Laborales de Mujeres y Hombres',
+      objective: 'Comprender la Ley Orgánica para la Igualdad Salarial, el Acuerdo MDT-2025-006 y la reforma MTDH-2026-049.',
+      desc: 'Marco constitucional y legal vigente, Convenios OIT 100 y 111, incorporación expresa de obligaciones laborales de mujeres y hombres, carga horaria de 10 a 40 horas, responsabilidades del representante legal y directorio, y proceso de reporte en el SUT.'
     },
     {
-      number: 'Módulo 2',
-      title: 'Igualdad de Género, Inclusión y Conciliación Laboral-Familiar',
-      objective: 'Reconocer sesgos inconscientes y aplicar prácticas de inclusión y conciliación de la vida laboral y familiar.',
-      desc: 'Medición de la brecha salarial en Ecuador, segregación horizontal y vertical (techo de cristal), sesgos en selección, evaluación y complementos salariales, corresponsabilidad y políticas de conciliación laboral y familiar.'
+      number: 'Módulo 2 · Literal b)',
+      tag: 'Eje Obligatorio',
+      title: 'Igualdad de Género y Desactivación de Sesgos Inconscientes',
+      objective: 'Identificar estereotipos y sesgos inconscientes que impactan la equidad salarial y el desarrollo profesional.',
+      desc: 'Diagnóstico de la brecha salarial en Ecuador, segregación horizontal y vertical (techo de cristal), sesgos en selección, evaluación del desempeño, ascensos y asignación de complementos o bonos.'
     },
     {
-      number: 'Módulo 3',
+      number: 'Módulo 3 · Literal c)',
+      tag: 'Convalidable Art. 3.1',
       title: 'Erradicación de la Violencia y No Discriminación Laboral',
-      objective: 'Identificar conductas de acoso y discriminación aplicando los protocolos obligatorios vigentes del Ministerio.',
-      desc: 'Tipificación de violencia laboral y acoso por razones de género (Convenio 190 OIT), articulación con el Protocolo de Prevención de Discriminación, Violencia y Acoso Laboral (horas convalidables), rutas seguras de denuncia y medidas sin represalias.'
+      objective: 'Prevenir y abordar conductas de acoso y discriminación aplicando los protocolos vigentes del Ministerio.',
+      desc: 'Tipificación de violencia y acoso por razones de género (Convenio 190 OIT), articulación con el Protocolo de Prevención de la Discriminación, Violencia y Acoso Laboral, canales seguros de denuncia interna y medidas de protección sin represalias.'
     },
     {
-      number: 'Módulo 4',
+      number: 'Módulo 4 · Literal d)',
+      tag: 'Nuevo en MTDH-2026-049',
+      isNew: true,
+      title: 'Igualdad de Oportunidades, Inclusión Laboral y Conciliación Laboral-Familiar',
+      objective: 'Implementar prácticas de inclusión y organización del trabajo que aseguren oportunidades equitativas sin barreras familiares.',
+      desc: 'Tema nuevo obligatorio del Art. 3 literal d): comunicación y asignación equitativa de oportunidades, inclusión laboral efectiva, corresponsabilidad y esquemas de conciliación entre la vida laboral y familiar.'
+    },
+    {
+      number: 'Módulo 5 · Literal e)',
+      tag: 'Reubicado al Literal e)',
       title: 'Trabajo de Igual Valor y Auditoría Técnica Salarial',
-      objective: 'Aplicar criterios técnicos objetivos para valorar puestos según sus funciones y garantizar equidad retributiva.',
-      desc: 'El principio de trabajo de igual valor según funciones del personal, factores objetivos de valoración (competencias, esfuerzo, responsabilidad y condiciones), bandas salariales neutrales, diagnóstico de brecha y evaluación final (mín. 70/100).'
+      objective: 'Aplicar criterios técnicos objetivos para valorar puestos según sus funciones y garantizar transparencia retributiva.',
+      desc: 'Principio de trabajo de igual valor conforme a la naturaleza de las funciones del personal, factores objetivos de valoración (competencias, esfuerzo, responsabilidad y condiciones), bandas salariales neutrales y evaluación final (mín. 70/100).'
     }
+  ];
+
+  const employerChecklist = [
+    'Confirmar si la empresa ya reportó en el SUT las acciones del año 2025; si aún no lo hace, ejecutar y cargar respaldos hasta el 31 de enero de 2027.',
+    'Planificar y ejecutar el programa del año 2026 (entre 10 y 40 horas) para reportarlo en el SUT hasta el 28 de febrero de 2027.',
+    'Incorporar el nuevo literal d) (igualdad de oportunidades, inclusión laboral y conciliación laboral-familiar) y actualizar las referencias al trabajo de igual valor como literal e).',
+    'Documentar una matriz de horas concurrentes (Art. 3.1) si se convalidan horas previas y verificar que el representante legal y los miembros del directorio consten en los registros.'
   ];
 
   const timelineSteps = [
     {
       step: '01',
-      title: 'Auditoría de Horas & Diagnóstico (DNC)',
-      desc: 'Revisamos capacitaciones previas de 2025 y 2026 (Planes de Igualdad y Prevención de Acoso) para convalidar horas y censamos al 100% del personal, representante legal y directorio.',
+      title: 'Auditoría de Horas & Matriz Art. 3.1',
+      desc: 'Revisamos capacitaciones previas de 2025 y 2026 (Planes de Igualdad y Prevención de Acoso) para documentar la matriz de convalidación y censamos al 100% del personal, representante legal y directorio.',
       tag: 'Convalidación'
     },
     {
       step: '02',
       title: 'Diseño Curricular Flexible (10 a 40 Horas)',
-      desc: 'Estructuramos el programa integral de 40 horas o la ruta complementaria desde 10 horas en modalidad virtual, presencial o híbrida sin afectar tus turnos.',
+      desc: 'Estructuramos el programa integral de 40 horas o la ruta complementaria desde 10 horas cubriendo los 5 literales (a–e) del nuevo Art. 3 en modalidad virtual, presencial o híbrida.',
       tag: 'Planificación'
     },
     {
       step: '03',
       title: 'Ejecución Metodología ERCA 24/7',
-      desc: 'Formación interactiva con trazabilidad automática en plataforma LMS, casos prácticos sectoriales y acompañamiento de consultores legales senior.',
+      desc: 'Formación continua e interactiva con trazabilidad automática de asistencia y evaluaciones en plataforma LMS, casos prácticos y acompañamiento de consultores legales senior.',
       tag: 'Formación Activa'
     },
     {
       step: '04',
-      title: 'Certificación Oficial & Reporte en el SUT',
-      desc: 'Evaluación final (≥ 70/100), emisión de certificados digitales verificables y carpeta técnica lista para cargar en el SUT antes del 31 de enero y 28 de febrero de 2027.',
+      title: 'Expediente Auditable & Reporte en el SUT',
+      desc: 'Evaluación final (≥ 70/100), certificados individuales verificables en línea y carpeta técnica lista para el SUT y verificación de oficio (Art. 9) ante el Director Regional de Trabajo.',
       tag: 'Blindaje Legal'
+    }
+  ];
+
+  const faqs = [
+    {
+      q: '¿Qué cambia exactamente con el Acuerdo Ministerial Nro. MTDH-2026-049?',
+      a: 'Suscrito el 30 de noviembre de 2026 y vigente desde su suscripción, el MTDH-2026-049 reforma el MDT-2025-006 y deroga el MDT-2025-185. No elimina la obligación de capacitar: reemplaza el bloque fijo de 40 horas por un rango de 10 a 40 horas anuales, añade el nuevo literal d) (igualdad de oportunidades, inclusión laboral y conciliación laboral-familiar), crea el Art. 3.1 para convalidar horas previas, tipifica la infracción grave (Art. 6), faculta la verificación de oficio (Art. 9) y amplía los plazos de reporte en el SUT.'
+    },
+    {
+      q: '¿Quiénes están obligados en el sector privado y en el sector público?',
+      a: 'En el sector privado aplica a todas las empresas a través de su unidad de Talento Humano y abarca a todos los trabajadores, incluyendo expresamente al representante legal y a los miembros del directorio (10 a 40 horas según planificación interna). En el sector público y empresas públicas la máxima autoridad o su delegado capacita a todos los obreros y servidores, incluida la propia autoridad, conforme al Plan Anual de Capacitación aprobado por el Ministerio.'
+    },
+    {
+      q: '¿Cómo funciona la convalidación de horas concurrentes (nuevo Artículo 3.1)?',
+      a: 'Las horas de capacitación y sensibilización ya dictadas por otras obligaciones legales —incluidos los Planes de Igualdad y el Protocolo de Prevención de la Discriminación, Violencia y Acoso Laboral— se computan para cumplir el Art. 3 siempre que aborden los literales a), b), c) y d). No se exige repetir contenidos ya acreditados para el mismo período y mismas personas, pero es indispensable contar con una matriz documentada que relacione cada actividad con el literal cubierto, período, asistentes y evidencias.'
+    },
+    {
+      q: '¿Conviene quedarse en 10 horas o ejecutar un programa más amplio?',
+      a: 'La norma establece 10 horas como mínimo y 40 horas como máximo anual, siempre que alcancen para cubrir los cinco literales del nuevo Art. 3. Quedarse en 10 horas repartidas entre cinco ejes suele dejar poco margen para casos prácticos y evidencias sólidas si la empresa no convalida horas previas. En BaluarTalent & Co. te ayudamos a elegir la carga óptima (10, 20 o 40 horas) según tu tamaño, turnos y capacitaciones previas.'
+    },
+    {
+      q: '¿Cuáles son los nuevos plazos de reporte en el SUT?',
+      a: 'Las disposiciones transitorias del MTDH-2026-049 amplían los plazos en el Sistema Único de Trabajo (SUT): el cumplimiento correspondiente al año 2025 se reporta hasta el 31 de enero de 2027, y el cumplimiento del año 2026 se reporta hasta el 28 de febrero de 2027. El anterior plazo del 30 de noviembre de 2026 (MDT-2025-185) quedó derogado.'
+    },
+    {
+      q: '¿Cuál es la sanción por incumplir y cómo opera la verificación de oficio?',
+      a: 'Según el nuevo Art. 6, para empleadores bajo el Código del Trabajo la falta de capacitación constituye una infracción grave (por inobservar el Art. 42, numeral 36 del Código del Trabajo), verificable en inspección laboral y sancionada conforme al Acuerdo Ministerial MDT-2023-140 o norma vigente. En el sector público (LOSEP), se notifica a la máxima autoridad para iniciar proceso disciplinario. Además, el Art. 9 faculta al Ministerio a verificar el cumplimiento de oficio y emitir la certificación a través del Director Regional de Trabajo y Servicio Público.'
+    },
+    {
+      q: '¿Qué entregables y certificados recibe la empresa para respaldar la carga en el SUT?',
+      a: 'Entregamos: 1) Certificados individuales con código único verificable en línea y respaldo normativo (MDT-2025-006 / Reforma MTDH-2026-049) para cada participante aprobado (nota mínima 70/100), 2) Informe técnico consolidado de gestión, asistencia y trazabilidad LMS incluyendo nómina, representante legal y directorio, y 3) Matriz de correspondencia por literales (a–e) y horas concurrentes (Art. 3.1) lista para auditorías.'
     }
   ];
 
@@ -113,10 +174,11 @@ export default function IgualdadSalarial({ onOpenContact }) {
               </h1>
 
               <p className="igualdad-hero-lead">
-                Cumple con las nuevas reglas del Ministerio de Trabajo y Desarrollo Humano sin duplicar capacitaciones:
-                carga anual flexible de <strong>10 a 40 horas</strong>, convalidación de horas previas y nuevos plazos para reportar en el SUT hasta el{' '}
-                <strong><time dateTime="2027-01-31">31 de enero de 2027</time></strong> (período 2025) y{' '}
-                <strong><time dateTime="2027-02-28">28 de febrero de 2027</time></strong> (período 2026).
+                El <strong>Acuerdo Ministerial MTDH-2026-049</strong> (vigente desde el 30 de noviembre de 2026) reorganizó la capacitación obligatoria: pasa de 40 horas fijas a un rango anual de{' '}
+                <strong>10 a 40 horas</strong>, incorpora un <strong>quinto eje obligatorio (literal d)</strong>, permite{' '}
+                <strong>convalidar horas previas (Art. 3.1)</strong> y amplía los plazos de reporte en el SUT hasta el{' '}
+                <strong><time dateTime="2027-01-31">31 de enero de 2027</time></strong> (2025) y{' '}
+                <strong><time dateTime="2027-02-28">28 de febrero de 2027</time></strong> (2026).
               </p>
 
               {/* Badges de especificaciones clave */}
@@ -124,32 +186,32 @@ export default function IgualdadSalarial({ onOpenContact }) {
                 <div className="igualdad-spec-item">
                   <span className="spec-icon" aria-hidden="true">⏳</span>
                   <div>
-                    <strong>Duración: 10 a 40 horas</strong>
+                    <strong>De 10 a 40 horas anuales</strong>
                     <span>Presencial, virtual o híbrida</span>
                   </div>
                 </div>
 
                 <div className="igualdad-spec-item">
-                  <span className="spec-icon" aria-hidden="true">👥</span>
+                  <span className="spec-icon" aria-hidden="true">📚</span>
                   <div>
-                    <strong>100% del personal y directivos</strong>
-                    <span>Incluye representante legal y directorio</span>
+                    <strong>5 ejes obligatorios (Art. 3)</strong>
+                    <span>Incluye nuevo literal d) de conciliación</span>
                   </div>
                 </div>
 
                 <div className="igualdad-spec-item">
                   <span className="spec-icon" aria-hidden="true">🔄</span>
                   <div>
-                    <strong>Convalidación de horas</strong>
+                    <strong>Convalidación (Art. 3.1)</strong>
                     <span>Suman Planes de Igualdad y Acoso</span>
                   </div>
                 </div>
 
                 <div className="igualdad-spec-item">
-                  <span className="spec-icon" aria-hidden="true">📜</span>
+                  <span className="spec-icon" aria-hidden="true">👥</span>
                   <div>
-                    <strong>Certificado y respaldo SUT</strong>
-                    <span>Validación digital ante inspecciones</span>
+                    <strong>100% personal y directivos</strong>
+                    <span>Incluye rep. legal y directorio</span>
                   </div>
                 </div>
               </div>
@@ -157,7 +219,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
               {/* Acciones principales B2B */}
               <div className="igualdad-hero-cta-group">
                 <a
-                  href="mailto:info@baluartalent.com?subject=Solicitud%20de%20Asesor%C3%ADa%20y%20Cotizaci%C3%B3n%20B2B%20-%20Igualdad%20Salarial%20MTDH-2026-049"
+                  href="mailto:info@baluartalent.com?subject=Solicitud%20de%20Asesor%C3%ADa%20y%20Cotizaci%C3%B3n%20B2B%20-%20Igualdad%20Salarial%20MDT-2025-006%20Reforma%20MTDH-2026-049"
                   className="btn-primary-glow btn-lg igualdad-cta-btn"
                 >
                   Solicitar Asesoría &amp; Cotización B2B <span aria-hidden="true">💼</span>
@@ -179,7 +241,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
               <div className="hero-card-image-wrap">
                 <img
                   src="/courses/igualdad_salarial.jpg"
-                  alt="Capacitación Obligatoria Ley de Igualdad Salarial Ecuador MTDH-2026-049"
+                  alt="Capacitación Obligatoria Ley de Igualdad Salarial Ecuador MDT-2025-006 Reforma MTDH-2026-049"
                   className="hero-card-img"
                   width="480"
                   height="280"
@@ -208,9 +270,10 @@ export default function IgualdadSalarial({ onOpenContact }) {
 
                 <ul className="hero-card-checkpoints">
                   <li>✔ Alineado al Acuerdo MDT-2025-006 (Reforma MTDH-2026-049)</li>
-                  <li>✔ Carga flexible de 10 a 40 horas con convalidación</li>
+                  <li>✔ 5 módulos completos cubriendo literales a), b), c), d) y e)</li>
+                  <li>✔ Carga flexible de 10 a 40 horas + matriz Art. 3.1</li>
                   <li>✔ Cobertura: nómina, representante legal y directorio</li>
-                  <li>✔ Informe consolidado de asistencia para carga en SUT</li>
+                  <li>✔ Expediente listo para SUT y verificación de oficio (Art. 9)</li>
                 </ul>
 
                 <button
@@ -226,55 +289,79 @@ export default function IgualdadSalarial({ onOpenContact }) {
         </div>
       </header>
 
-      {/* 2. SECCIÓN: NUEVAS REGLAS Y PRÓRROGAS (MARCO LEGAL ACTUALIZADO) */}
+      {/* 2. SECCIÓN: QUÉ CAMBIA CON LA REFORMA MTDH-2026-049 (CUADRO COMPARATIVO + CLAVES) */}
       <section className="section-padding bg-alt-light" aria-labelledby="marco-legal-heading">
         <div className="container">
           <div className="section-title text-center">
-            <span className="subtitle">MARCO LEGAL ACTUALIZADO &bull; ECUADOR</span>
-            <h2 id="marco-legal-heading">Nuevas Reglas y Prórrogas del Acuerdo MTDH-2026-049</h2>
-            <p className="section-desc" style={{ maxWidth: '840px', textAlign: 'left', margin: '0 0 1.5rem 0' }}>
-              El 30 de noviembre de 2026, el Ministerio de Trabajo y Desarrollo Humano expidió el{' '}
-              <strong>Acuerdo Ministerial Nro. MTDH-2026-049</strong> (que reforma el MDT-2025-006 y deroga el MDT-2025-185),
-              actualizando la carga horaria, habilitando la convalidación de capacitaciones previas y ampliando los plazos para reportar evidencias en el{' '}
-              <strong>Sistema Único de Trabajo (SUT)</strong>.
+            <span className="subtitle">ANÁLISIS NORMATIVO COMPLETO &bull; ECUADOR</span>
+            <h2 id="marco-legal-heading">¿Qué cambia con la Reforma MTDH-2026-049 al Acuerdo MDT-2025-006?</h2>
+            <p className="section-desc" style={{ maxWidth: '860px', textAlign: 'left', margin: '0 0 1.5rem 0' }}>
+              Expedido el <strong>30 de noviembre de 2026</strong> por el Ministerio de Trabajo y Desarrollo Humano y vigente desde su suscripción, el{' '}
+              <strong>Acuerdo Ministerial MTDH-2026-049</strong> no elimina la obligación anual de capacitar: la reorganiza con nuevas reglas de carga horaria, contenidos, convalidación, sanciones y verificación de oficio, derogando además el anterior Acuerdo MDT-2025-185.
             </p>
           </div>
 
-          <div className="normative-cards-grid">
-            <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">⚖️</div>
-              <h3>Carga Horaria Flexible (10 a 40 Horas)</h3>
-              <p>
-                Las organizaciones deben ejecutar procesos de capacitación continua con una duración mínima de <strong>10 horas</strong> y máxima de <strong>40 horas anuales</strong>, en modalidad presencial, virtual o híbrida (sincrónica o asincrónica).
-              </p>
-              <div className="normative-tag">MTDH-2026-049 Vigente</div>
-            </article>
+          {/* Tabla comparativa Antes vs Después */}
+          <div className="igualdad-comparison-wrap" role="region" aria-labelledby="tabla-comparativa-caption" tabIndex={0}>
+            <table className="igualdad-comparison-table">
+              <caption id="tabla-comparativa-caption" className="sr-only">
+                Comparación entre el texto anterior del Acuerdo MDT-2025-006 y la reforma vigente MTDH-2026-049
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Aspecto Normativo</th>
+                  <th scope="col">Texto anterior (MDT-2025-006)</th>
+                  <th scope="col">Después de la reforma (MTDH-2026-049)</th>
+                </tr>
+              </thead>
+              <tbody>
+                {comparisonRows.map((row, idx) => (
+                  <tr key={idx}>
+                    <th scope="row">{row.aspect}</th>
+                    <td>{row.before}</td>
+                    <td><strong>{row.after}</strong></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
+          {/* Tarjetas clave: Sector Privado/Público, Art. 3.1, Art. 6 y Art. 9 */}
+          <div className="normative-cards-grid" style={{ marginTop: '2.5rem' }}>
             <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">🔄</div>
-              <h3>Convalidación de Horas Previas</h3>
+              <div className="normative-card-icon" aria-hidden="true">🏢</div>
+              <h3>Sector Privado y Sector Público (Art. 3)</h3>
               <p>
-                Las horas ya dictadas por <strong>Planes de Igualdad</strong> o el <strong>Protocolo de Prevención de Discriminación, Violencia y Acoso Laboral</strong> sí suman para cumplir este requisito si cubren los ejes temáticos y tienen respaldo.
-              </p>
-              <div className="normative-tag">Sin Duplicar Costos</div>
-            </article>
-
-            <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">👥</div>
-              <h3>Nómina, Representante Legal y Directorio</h3>
-              <p>
-                En el sector privado aplica a todas las empresas y exige capacitar a todo el personal, <strong>incluyendo expresamente al representante legal y a los miembros del directorio</strong>. En el sector público incluye a obreros, servidores y máxima autoridad o delegado.
+                <strong>Sector privado:</strong> todas las empresas deben capacitar a todos sus trabajadores, <strong>incluyendo al representante legal y miembros del directorio</strong> (10 a 40h según planificación interna). <strong>Sector público:</strong> máxima autoridad o delegado capacita a todos los obreros y servidores, incluida la propia autoridad, según el Plan Anual aprobado.
               </p>
               <div className="normative-tag">Cobertura 100% Obligatoria</div>
             </article>
 
             <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">🛡️</div>
-              <h3>Inspecciones de Oficio y Sanciones</h3>
+              <div className="normative-card-icon" aria-hidden="true">🔄</div>
+              <h3>Cómputo de Horas Concurrentes (Art. 3.1)</h3>
               <p>
-                El Ministerio verificará el cumplimiento de oficio. En el sector privado constituye una <strong>infracción laboral grave</strong> (Art. 42 num. 36 del Código del Trabajo, multas conforme al MDT-2023-140); en el sector público activa el régimen disciplinario bajo la LOSEP.
+                Se computan horas dictadas por <strong>Planes de Igualdad</strong> y el <strong>Protocolo de Prevención de Discriminación, Violencia y Acoso Laboral</strong>, siempre que aborden los literales <strong>a), b), c) y d)</strong>. No exige repetir contenidos acreditados para el mismo período y personas, pero requiere una <strong>matriz documentada</strong> con evidencias.
+              </p>
+              <div className="normative-tag">Sin Duplicar Costos</div>
+            </article>
+
+            <article className="normative-card">
+              <div className="normative-card-icon" aria-hidden="true">⚖️</div>
+              <h3>Infracción Grave y Sanciones (Art. 6)</h3>
+              <p>
+                En el sector privado (Código del Trabajo), omitir la capacitación es una <strong>infracción laboral grave</strong> (Art. 42, numeral 36), verificable mediante inspección y sancionada conforme al <strong>Acuerdo MDT-2023-140</strong> o norma vigente. En el sector público (LOSEP) activa el proceso disciplinario contra el funcionario responsable.
               </p>
               <div className="normative-tag">Blindaje Jurídico</div>
+            </article>
+
+            <article className="normative-card">
+              <div className="normative-card-icon" aria-hidden="true">🔍</div>
+              <h3>Verificación de Oficio y Certificación (Art. 9)</h3>
+              <p>
+                Además de la postulación voluntaria, el Ministerio podrá <strong>verificar de oficio</strong> el cumplimiento de los artículos 3 y 4 (Art. 10 de la Ley). Una vez verificado, el <strong>Director Regional de Trabajo y Servicio Público</strong> emite la certificación oficial, por lo que conviene mantener el expediente al día todo el año.
+              </p>
+              <div className="normative-tag">Control Permanente</div>
             </article>
           </div>
 
@@ -284,36 +371,37 @@ export default function IgualdadSalarial({ onOpenContact }) {
               <span className="deadline-strip-badge">Reporte SUT Período 2025 • MTDH-2026-049</span>
               <strong>Hasta el <time dateTime="2027-01-31">31 de enero de 2027</time></strong>
               <p>
-                Plazo ampliado para cargar en el SUT las evidencias, registros de asistencia y certificados de la capacitación correspondiente al año 2025.
+                Plazo ampliado (derogando el anterior límite del 30 de noviembre del MDT-2025-185) para cargar en el SUT las evidencias, asistencia y certificados del año 2025.
               </p>
             </div>
             <div className="deadline-strip-item">
               <span className="deadline-strip-badge">Reporte SUT Período 2026 • MTDH-2026-049</span>
               <strong>Hasta el <time dateTime="2027-02-28">28 de febrero de 2027</time></strong>
               <p>
-                Plazo ampliado para registrar en el SUT el cumplimiento del período 2026 (10 a 40 horas), verificando la inclusión de representante legal y directorio.
+                Plazo ampliado para registrar en el SUT el cumplimiento del período 2026 (10 a 40 horas, 5 literales), verificando la inclusión de representante legal y directorio.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 3. SECCIÓN: TEMARIO COMPLETO (EJES MÍNIMOS OBLIGATORIOS MTDH-2026-049) */}
+      {/* 3. SECCIÓN: TEMARIO COMPLETO (5 MÓDULOS ALINEADOS A LITERALES a–e DEL NUEVO ART. 3) */}
       <section className="section-padding" aria-labelledby="temario-heading">
         <div className="container">
           <div className="section-title text-center">
-            <span className="subtitle">CONTENIDOS MÍNIMOS OBLIGATORIOS &bull; 10 A 40 HORAS</span>
-            <h2 id="temario-heading">Estructura Académica del Programa (Integral o Convalidable)</h2>
-            <p className="section-desc" style={{ maxWidth: '840px', textAlign: 'left', margin: '0 0 1.5rem 0' }}>
-              Un programa diseñado por especialistas en derecho laboral, remuneraciones y desarrollo organizacional que cubre todos los ejes exigidos por el Acuerdo MTDH-2026-049, adaptable tanto en formato completo (40 horas) como en módulos complementarios (desde 10 horas) si tu empresa convalida horas previas.
+            <span className="subtitle">NUEVO ARTÍCULO 3 &bull; 5 EJES OBLIGATORIOS (10 A 40 HORAS)</span>
+            <h2 id="temario-heading">Estructura Académica del Programa: Literales a), b), c), d) y e)</h2>
+            <p className="section-desc" style={{ maxWidth: '860px', textAlign: 'left', margin: '0 0 1.5rem 0' }}>
+              Actualizamos nuestro temario a los <strong>cinco literales obligatorios</strong> del nuevo Artículo 3, incorporando el <strong>nuevo literal d)</strong> (igualdad de oportunidades, inclusión laboral y conciliación laboral-familiar) y reubicando el trabajo de igual valor en el <strong>literal e)</strong>. Disponible en formato integral (40 horas) o modular/complementario (10 a 20 horas) si tu empresa convalida horas previas bajo el Art. 3.1.
             </p>
           </div>
 
           <div className="modules-grid-list igualdad-modules-grid">
             {modules.map((m, index) => (
-              <article key={index} className="module-item-card">
-                <div style={{ marginBottom: '1rem' }}>
+              <article key={index} className={`module-item-card${m.isNew ? ' module-card-new' : ''}`}>
+                <div className="module-card-header-row">
                   <div className="module-item-badge">{m.number}</div>
+                  <span className={`module-status-pill${m.isNew ? ' is-new' : ''}`}>{m.tag}</span>
                 </div>
                 <h3 className="module-item-title">{m.title}</h3>
                 <div className="module-objective-box">
@@ -325,12 +413,22 @@ export default function IgualdadSalarial({ onOpenContact }) {
             ))}
           </div>
 
+          {/* Checklist de acción inmediata para el empleador */}
+          <div className="igualdad-action-checklist">
+            <h3><span aria-hidden="true">✅</span> ¿Qué debe hacer ahora tu empresa?</h3>
+            <ul>
+              {employerChecklist.map((item, idx) => (
+                <li key={idx}>{item}</li>
+              ))}
+            </ul>
+          </div>
+
           {/* Banner de llamada dentro de la sección */}
           <div className="temario-callout-box">
             <div className="callout-content">
               <h3>¿Ya dictaste capacitaciones de acoso o Planes de Igualdad este año?</h3>
               <p>
-                Auditamos tus respaldos de 2025 y 2026, convalidamos las horas elegibles y diseñamos un plan a la medida (10 a 40 horas) adaptado a los turnos y niveles de tu organización.
+                Elaboramos tu matriz de cálculo de horas concurrentes (Art. 3.1), incorporamos el nuevo literal d) y diseñamos el plan exacto (10, 20 o 40 horas) adaptado a los turnos de tu organización.
               </p>
             </div>
             <button type="button" className="nav-cta-btn" onClick={onOpenContact}>
@@ -371,7 +469,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
             <span className="subtitle">MODALIDADES FLEXIBLES MTDH-2026-049</span>
             <h2 id="modalidades-heading">Opciones de Capacitación Adaptadas a tu Operación</h2>
             <p className="section-desc" style={{ maxWidth: '800px', textAlign: 'left', margin: '0 0 1.5rem 0' }}>
-              Evita fricciones en la jornada laboral. Implementamos la modalidad presencial, virtual o híbrida que mejor se adapte al volumen, turnos y dinamismo de tu nómina.
+              Evita fricciones en la jornada laboral. Implementamos la modalidad presencial, virtual o híbrida (sincrónica o asincrónica) que mejor se adapte al volumen, turnos y dinamismo de tu nómina.
             </p>
           </div>
 
@@ -423,10 +521,10 @@ export default function IgualdadSalarial({ onOpenContact }) {
         <div className="container">
           <div className="deliverables-wrapper">
             <div className="deliverables-content">
-              <span className="subtitle">EVIDENCIAS AUDITABLES PARA EL SUT</span>
+              <span className="subtitle">EXPEDIENTE AUDITABLE PARA EL SUT Y VERIFICACIÓN DE OFICIO</span>
               <h2 id="entregables-heading">Alcance del Servicio y Entregables Corporativos</h2>
               <p style={{ textAlign: 'left', marginBottom: '1.8rem' }}>
-                Garantizamos que tu carpeta de Talento Humano cuente con toda la documentación probatoria requerida para cargar en el SUT y responder ante inspecciones de oficio:
+                Garantizamos que tu carpeta de Talento Humano cuente con toda la documentación probatoria requerida para cargar en el SUT y responder ante verificaciones de oficio (Art. 9):
               </p>
 
               <div className="deliverables-list">
@@ -438,8 +536,8 @@ export default function IgualdadSalarial({ onOpenContact }) {
                     <div className="deliverable-row">
                       <div className="deliv-icon" aria-hidden="true">📋</div>
                       <div>
-                        <strong>Informe Técnico de Gestión y Convalidación</strong>
-                        <p>Documento ejecutivo institucional con nómina cubierta (incluyendo representante legal y directorio), calificaciones, horas acreditadas y firmas de facilitadores.</p>
+                        <strong>Informe Técnico de Gestión y Matriz Art. 3.1</strong>
+                        <p>Documento ejecutivo institucional con nómina cubierta (incluyendo representante legal y directorio), mapeo de literales a–e, convalidación de horas concurrentes y firmas de facilitadores.</p>
                       </div>
                     </div>
                     <div className="deliverable-row">
@@ -452,8 +550,8 @@ export default function IgualdadSalarial({ onOpenContact }) {
                     <div className="deliverable-row">
                       <div className="deliv-icon" aria-hidden="true">📐</div>
                       <div>
-                        <strong>Matriz de Calificaciones y Herramientas Técnicas</strong>
-                        <p>Base de datos auditable con notas (&ge; 70/100) y copias de las plantillas de diagnóstico y auditoría salarial básica desarrolladas durante el programa.</p>
+                        <strong>Matriz de Calificaciones y Respaldo de Evaluaciones</strong>
+                        <p>Base de datos auditable con notas (&ge; 70/100) y evidencias de aprobación por participante, incorporaciones y recuperaciones durante el año.</p>
                       </div>
                     </div>
                   </div>
@@ -475,7 +573,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
                       <div className="deliv-icon" aria-hidden="true">📖</div>
                       <div>
                         <strong>Manual Digital del Participante</strong>
-                        <p>Compendio descargable en PDF con fundamentos legales actualizados, metodologías de trabajo de igual valor y guías sobre canales de denuncia.</p>
+                        <p>Compendio descargable en PDF con los 5 ejes actualizados del Art. 3, metodologías de trabajo de igual valor y guías prácticas sobre canales de denuncia.</p>
                       </div>
                     </div>
                   </div>
@@ -496,8 +594,8 @@ export default function IgualdadSalarial({ onOpenContact }) {
                     <span>Carga Anual</span>
                   </div>
                   <div className="stat-pill">
-                    <strong>100%</strong>
-                    <span>Incl. Directivos</span>
+                    <strong>5 Ejes</strong>
+                    <span>Lit. a–e</span>
                   </div>
                   <div className="stat-pill">
                     <strong>31 Ene</strong>
@@ -521,7 +619,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
             <span className="subtitle">RESOLUCIÓN DE DUDAS FRECUENTES</span>
             <h2 id="faq-heading">Preguntas Frecuentes sobre el Acuerdo MDT-2025-006 (Reforma MTDH-2026-049)</h2>
             <p className="section-desc">
-              Todo lo que Talento Humano y Gerencia Legal deben saber sobre la prórroga, convalidación de horas y carga de respaldos en el SUT.
+              Todo lo que Talento Humano y Gerencia Legal deben saber sobre la carga de 10 a 40 horas, el nuevo literal d), la convalidación (Art. 3.1), sanciones (Art. 6), verificación de oficio (Art. 9) y plazos del SUT.
             </p>
           </div>
 
@@ -547,7 +645,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
             </div>
             <h2 id="cta-final-heading">Asegura el reporte en el SUT a tiempo</h2>
             <p>
-              No expongas a tu organización a inspecciones de oficio ni infracciones graves. Verifica la inclusión del representante legal y directorio, convalida tus capacitaciones previas y completa las horas requeridas con respaldo oficial.
+              No expongas a tu organización a inspecciones de oficio ni infracciones graves. Verifica la inclusión del representante legal y directorio, convalida tus capacitaciones previas (Art. 3.1) y completa los 5 ejes obligatorios con respaldo oficial.
             </p>
 
             <div className="cta-box-buttons">
@@ -560,7 +658,7 @@ export default function IgualdadSalarial({ onOpenContact }) {
                 Contactar por WhatsApp <span aria-hidden="true">💬</span>
               </a>
               <a
-                href="mailto:info@baluartalent.com?subject=Cotizaci%C3%B3n%20Capacitaci%C3%B3n%20Igualdad%20Salarial%20MTDH-2026-049"
+                href="mailto:info@baluartalent.com?subject=Cotizaci%C3%B3n%20Capacitaci%C3%B3n%20Igualdad%20Salarial%20MDT-2025-006%20Reforma%20MTDH-2026-049"
                 className="btn-secondary-glow btn-lg btn-email-cta"
               >
                 <span aria-hidden="true">✉️</span> info@baluartalent.com

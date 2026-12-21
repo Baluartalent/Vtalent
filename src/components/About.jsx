@@ -64,22 +64,6 @@ export default function About() {
             </div>
           </div>
         </div>
-
-        {/* Right Side: Image / Graphic */}
-        <div className="about-visual">
-          <div className="about-image-wrapper">
-            <img 
-              src="/hero_recruitment.png" 
-              alt="Gestión de Talento Humano y Consultoría - BaluarTalent & Co." 
-              className="about-image"
-              loading="lazy"
-            />
-            <div className="glass-card experience-badge">
-              <span className="badge-number">100%</span>
-              <span className="badge-text">Enfoque Estratégico</span>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

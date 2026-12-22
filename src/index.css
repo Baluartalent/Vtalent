@@ -7631,4 +7631,10 @@ footer {
   line-height: 1.55;
 }
 
+.normative-card-divider {
+  border: 0;
+  border-top: 1px solid var(--border-light);
+  margin: 0.85rem 0;
+}
+
 

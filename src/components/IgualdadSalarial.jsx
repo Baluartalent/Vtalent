@@ -324,42 +324,86 @@ export default function IgualdadSalarial({ onOpenContact }) {
           {/* Tarjetas clave: Sector Privado/Público, Art. 3.1, Art. 6 y Art. 9 */}
           <div className="normative-cards-grid" style={{ marginTop: '2.5rem' }}>
             <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">🏢</div>
+              <div className="normative-card-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
               <h3>Sector Privado y Sector Público (Art. 3)</h3>
-              <p>
-                <strong>Sector privado:</strong> todas las empresas deben capacitar a todos sus trabajadores, <strong>incluyendo al representante legal y miembros del directorio</strong> (10 a 40h según planificación interna).
-              </p>
-              <hr className="normative-card-divider" />
-              <p>
-                <strong>Sector público:</strong> la máxima autoridad o su delegado capacita a todos los obreros y servidores, incluida la propia autoridad, según el Plan Anual aprobado.
-              </p>
+              <div className="normative-card-body">
+                <p>
+                  <strong>Sector privado:</strong> Todas las empresas deben capacitar al 100% de su nómina, incluyendo expresamente al representante legal y a los miembros del directorio (10 a 40 horas anuales según planificación interna).
+                </p>
+                <hr className="normative-card-divider" />
+                <p>
+                  <strong>Sector público:</strong> La máxima autoridad o su delegado capacita a todos los obreros y servidores, incluida la propia autoridad, conforme al Plan Anual aprobado.
+                </p>
+              </div>
               <div className="normative-tag">Cobertura 100% Obligatoria</div>
             </article>
 
             <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">🔄</div>
-              <h3>Cómputo de Horas Concurrentes (Art. 3.1)</h3>
-              <p>
-                Se computan horas dictadas por <strong>Planes de Igualdad</strong> y el <strong>Protocolo de Prevención de Discriminación, Violencia y Acoso Laboral</strong>, siempre que aborden los temas del acuerdo ministerial. No exige repetir contenidos acreditados para el mismo período y personas, pero requiere una <strong>matriz documentada</strong> con evidencias.
-              </p>
+              <div className="normative-card-icon normative-card-icon-teal" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                  <path d="M3 3v5h5" />
+                  <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                  <path d="M16 16h5v5" />
+                </svg>
+              </div>
+              <h3>Convalidación de Horas Concurrentes (Art. 3.1)</h3>
+              <div className="normative-card-body">
+                <p>
+                  Las horas ya dictadas por <strong>Planes de Igualdad</strong> o el <strong>Protocolo de Prevención de Discriminación, Violencia y Acoso Laboral</strong> suman para cumplir esta obligación si abordan los temas del acuerdo ministerial.
+                </p>
+                <p>
+                  No exige repetir contenidos acreditados en el mismo período para las mismas personas, pero requiere una <strong>matriz documentada con evidencias</strong>.
+                </p>
+              </div>
               <div className="normative-tag">Sin Duplicar Costos</div>
             </article>
 
             <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">⚖️</div>
+              <div className="normative-card-icon normative-card-icon-amber" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <line x1="12" y1="8" x2="12" y2="12" />
+                  <line x1="12" y1="16" x2="12.01" y2="16" />
+                </svg>
+              </div>
               <h3>Infracción Grave y Sanciones (Art. 6)</h3>
-              <p>
-                En el sector privado (Código del Trabajo), omitir la capacitación es una <strong>infracción laboral grave</strong> (Art. 42, numeral 36), verificable mediante inspección y sancionada conforme al <strong>Acuerdo MDT-2023-140</strong> o norma vigente. En el sector público (LOSEP) activa el proceso disciplinario contra el funcionario responsable.
-              </p>
+              <div className="normative-card-body">
+                <p>
+                  <strong>Sector privado:</strong> Omitir la capacitación constituye una <strong>infracción laboral grave</strong> (Art. 42, numeral 36 del Código del Trabajo), verificable en inspección y sancionada conforme al Acuerdo MDT-2023-140 o norma vigente.
+                </p>
+                <hr className="normative-card-divider" />
+                <p>
+                  <strong>Sector público:</strong> El incumplimiento activa el proceso disciplinario bajo la LOSEP contra el funcionario responsable de la capacitación.
+                </p>
+              </div>
               <div className="normative-tag">Blindaje Jurídico</div>
             </article>
 
             <article className="normative-card">
-              <div className="normative-card-icon" aria-hidden="true">🔍</div>
+              <div className="normative-card-icon normative-card-icon-teal" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <path d="m9 15 2 2 4-4" />
+                </svg>
+              </div>
               <h3>Verificación de Oficio y Certificación (Art. 9)</h3>
-              <p>
-                Además de la postulación voluntaria, el Ministerio podrá <strong>verificar de oficio</strong> el cumplimiento de los artículos 3 y 4 (Art. 10 de la Ley). Una vez verificado, el <strong>Director Regional de Trabajo y Servicio Público</strong> emite la certificación oficial, por lo que conviene mantener el expediente al día todo el año.
-              </p>
+              <div className="normative-card-body">
+                <p>
+                  Además de la postulación voluntaria del empleador, el Ministerio podrá <strong>verificar de oficio</strong> el cumplimiento de las obligaciones de los artículos 3 y 4 (Art. 10 de la Ley).
+                </p>
+                <p>
+                  Una vez verificado, el <strong>Director Regional de Trabajo y Servicio Público</strong> emite la certificación oficial; por ello conviene mantener el expediente auditable todo el año.
+                </p>
+              </div>
               <div className="normative-tag">Control Permanente</div>
             </article>
           </div>

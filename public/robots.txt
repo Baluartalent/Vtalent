@@ -1,4 +1,27 @@
 User-agent: *
 Allow: /
 
+# Motores de búsqueda generativos / IA (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://baluartalent.com/sitemap.xml
+# Información estructurada para modelos de lenguaje: https://baluartalent.com/llms.txt

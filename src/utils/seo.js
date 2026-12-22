@@ -77,52 +77,159 @@ export const generateCoursesJsonLd = () => {
 export const generateIgualdadSalarialJsonLd = () => {
   return {
     "@context": "https://schema.org",
-    "@type": "Course",
-    "name": "Capacitación Obligatoria: Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MDT-2025-006 (Reforma MTDH-2026-049)",
-    "description": "Capacitación anual obligatoria de 10 a 40 horas académicas en equidad salarial, convalidación de horas y cumplimiento para reporte en el SUT (plazos 31 de enero y 28 de febrero de 2027), conforme al Acuerdo Ministerial MTDH-2026-049 y MDT-2025-006 en Ecuador.",
-    "url": `${BASE_URL}/capacitacion-igualdad-salarial`,
-    "provider": {
-      "@type": "Organization",
-      "name": "BaluarTalent & Co. Consultoría Integral",
-      "sameAs": BASE_URL
-    },
-    "hasCourseInstance": {
-      "@type": "CourseInstance",
-      "courseMode": "Blended",
-      "courseWorkload": "PT40H",
-      "description": "Modalidad presencial, virtual (sincrónica o asincrónica 24/7) o híbrida de 10 a 40 horas para todo el personal, representante legal y directorio."
-    },
-    "offers": {
-      "@type": "Offer",
-      "category": "Capacitación Corporativa B2B",
-      "availability": "https://schema.org/InStock",
-      "price": "0",
-      "priceCurrency": "USD",
-      "description": "Cotización corporativa B2B con diagnóstico de convalidación de horas y respaldo para reporte en el SUT (31 de enero de 2027 para 2025 y 28 de febrero de 2027 para 2026)."
-    }
+    "@graph": [
+      {
+        "@type": "Course",
+        "@id": `${BASE_URL}/capacitacion-igualdad-salarial#course`,
+        "name": "Capacitación Obligatoria: Ley Orgánica de Igualdad Salarial y Acuerdo Ministerial MDT-2025-006 (Reforma MTDH-2026-049)",
+        "description": "Programa corporativo de 10 a 40 horas anuales (5 ejes temáticos obligatorios) para empresas e instituciones públicas en Ecuador conforme al Acuerdo Ministerial MDT-2025-006 y su reforma MTDH-2026-049. Incluye convalidación de horas concurrentes (Art. 3.1), certificados verificables en línea y expediente listo para el reporte en el SUT (plazos 31 de enero de 2027 para 2025 y 28 de febrero de 2027 para 2026).",
+        "url": `${BASE_URL}/capacitacion-igualdad-salarial`,
+        "inLanguage": "es-EC",
+        "educationalCredentialAwarded": "Certificado Oficial de Capacitación Continua con código único verificable en línea",
+        "teaches": [
+          "Derechos y obligaciones laborales de mujeres y hombres",
+          "Igualdad de género y desactivación de sesgos inconscientes",
+          "Erradicación de la violencia y no discriminación laboral",
+          "Igualdad de oportunidades, inclusión laboral y conciliación de la vida laboral y familiar",
+          "Trabajo de igual valor y auditoría técnica salarial"
+        ],
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Todo el personal de empresas privadas (incluyendo representante legal y miembros del directorio) y servidores del sector público en Ecuador"
+        },
+        "provider": {
+          "@type": "Organization",
+          "@id": `${BASE_URL}/#organization`,
+          "name": "BaluarTalent & Co. Consultoría Integral",
+          "sameAs": BASE_URL
+        },
+        "hasCourseInstance": [
+          {
+            "@type": "CourseInstance",
+            "courseMode": ["Online", "Onsite", "Blended"],
+            "courseWorkload": "PT10H",
+            "inLanguage": "es-EC",
+            "description": "Ruta modular o complementaria de 10 a 20 horas para empresas que convalidan capacitaciones previas bajo el Art. 3.1."
+          },
+          {
+            "@type": "CourseInstance",
+            "courseMode": ["Online", "Onsite", "Blended"],
+            "courseWorkload": "PT40H",
+            "inLanguage": "es-EC",
+            "description": "Programa integral de hasta 40 horas en modalidad virtual asincrónica 24/7, sincrónica en vivo, presencial in-company o híbrida en todo el Ecuador."
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "category": "Capacitación Corporativa B2B",
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD",
+          "url": `${BASE_URL}/capacitacion-igualdad-salarial`,
+          "description": "Cotización corporativa B2B con diagnóstico de convalidación de horas (Art. 3.1) y expediente listo para el SUT."
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${BASE_URL}/capacitacion-igualdad-salarial#faq`,
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué cambia en la práctica con el Acuerdo Ministerial MTDH-2026-049?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vigente desde el 30 de noviembre de 2026, el MTDH-2026-049 reforma el MDT-2025-006 y deroga el MDT-2025-185: flexibiliza la carga de 40 horas fijas a un rango de 10 a 40 horas anuales, suma el eje de inclusión y conciliación laboral-familiar, habilita la convalidación de capacitaciones previas (Art. 3.1) y otorga nuevos plazos para reportar 2025 y 2026 en el SUT."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Quiénes deben recibir obligatoriamente la capacitación de igualdad salarial en Ecuador?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En el sector privado aplica a todas las empresas y debe incluir al 100% de la nómina, incluyendo expresamente al representante legal y a los miembros del directorio. En el sector público y empresas públicas abarca a todos los obreros y servidores, incluida la máxima autoridad o su delegado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Podemos convalidar capacitaciones que ya dictamos este año?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Bajo el nuevo Art. 3.1 se computan las horas de capacitación y sensibilización ya ejecutadas por Planes de Igualdad o por el Protocolo de Prevención de Discriminación, Violencia y Acoso Laboral, siempre que cubran los temas del acuerdo ministerial y cuenten con una matriz documentada de evidencias."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hasta cuándo se reportan las capacitaciones de 2025 y 2026 en el SUT?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El plazo para reportar el cumplimiento del período 2025 en el SUT se amplió hasta el 31 de enero de 2027, y el correspondiente al período 2026 hasta el 28 de febrero de 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿A qué sanciones se expone la empresa si no cumple con la capacitación?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Ministerio puede verificar el cumplimiento de oficio (Art. 9). En el sector privado constituye una infracción laboral grave (Art. 42, numeral 36 del Código del Trabajo), sancionada tras inspección conforme al Acuerdo MDT-2023-140. En el sector público (LOSEP) activa un proceso disciplinario."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué entregables recibe la empresa para respaldar el reporte en el SUT?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BaluarTalent & Co. entrega certificados individuales con código único verificable en línea (nota mínima 70/100), informe técnico consolidado de asistencia y trazabilidad LMS (incluyendo nómina, representante legal y directorio) y matriz de respaldo y convalidación de horas concurrentes (Art. 3.1)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${BASE_URL}/capacitacion-igualdad-salarial#breadcrumb`,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": `${BASE_URL}/`
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cursos",
+            "item": `${BASE_URL}/cursos`
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Capacitación Igualdad Salarial MDT-2025-006 (Reforma MTDH-2026-049)",
+            "item": `${BASE_URL}/capacitacion-igualdad-salarial`
+          }
+        ]
+      }
+    ]
   };
 };
 
 const SEO_ROUTES = {
   home: {
-    title: 'BaluarTalent & Co. Consultoría Integral | Recursos Humanos y Selección en Quito',
-    description: 'BaluarTalent & Co. Consultoría Integral es la consultora de Recursos Humanos líder en Quito, Ecuador. Especialistas en reclutamiento, selección de personal, nómina y clima laboral.',
+    title: 'BaluarTalent & Co. | Consultoría RRHH, Nómina y Capacitación Igualdad Salarial en Ecuador',
+    description: 'Consultora de Talento Humano en todo el Ecuador: capacitación obligatoria de Igualdad Salarial (MDT-2025-006 / Reforma MTDH-2026-049), outsourcing de nómina, asesoría jurídico-laboral y cursos certificados.',
     canonical: `${BASE_URL}/`,
-    keywords: 'recursos humanos quito, consultora de rrhh quito, reclutamiento y seleccion ecuador, outsourcing de nomina quito, gestion de talento humano ecuador, baluartalent, consultoria laboral quito',
+    keywords: 'baluartalent, recursos humanos ecuador, consultora rrhh quito, capacitacion igualdad salarial mtdh-2026-049, acuerdo ministerial mdt-2025-006, outsourcing de nomina ecuador, asesoria laboral sut, cursos capacitacion continua',
     structuredData: null
   },
   cursos: {
-    title: 'Cursos y Capacitación Continua en Quito | BaluarTalent & Co.',
-    description: 'Catálogo oficial de cursos y talleres de capacitación continua en Quito, Ecuador. Programas de 40 y 8 horas académicas en Gestión del Talento Humano, Legislación Laboral, SST y Liderazgo.',
+    title: 'Cursos Corporativos y Capacitación Continua en Ecuador | BaluarTalent & Co.',
+    description: 'Catálogo de cursos certificados (8h, 10–40h) en todo el Ecuador: Igualdad Salarial MTDH-2026-049, Talento Humano, Legislación Laboral, SST y Liderazgo en modalidad virtual, presencial o híbrida.',
     canonical: `${BASE_URL}/cursos`,
-    keywords: 'cursos recursos humanos quito, capacitacion continua ecuador, cursos de talento humano, taller legislacion laboral ecuador, cursos seguridad ocupacional sst, cursos online quito, baluartalent cursos',
+    keywords: 'cursos recursos humanos ecuador, capacitacion continua quito, curso igualdad salarial mtdh-2026-049, taller legislacion laboral ecuador, cursos seguridad ocupacional sst, cursos corporativos online',
     structuredData: generateCoursesJsonLd
   },
   'capacitacion-igualdad-salarial': {
-    title: 'Capacitación Igualdad Salarial MDT-2025-006 (Reforma MTDH-2026-049) | BaluarTalent & Co.',
-    description: 'Cumple con el Acuerdo Ministerial MDT-2025-006 (Reforma MTDH-2026-049): capacitación de 10 a 40 horas, convalidación de horas previas y reporte SUT hasta 31 ene 2027 (2025) y 28 feb 2027 (2026).',
+    title: 'Capacitación Igualdad Salarial MDT-2025-006 (Reforma MTDH-2026-049) | 10 a 40 Horas SUT | BaluarTalent & Co.',
+    description: 'Cumple con el Acuerdo MDT-2025-006 y la reforma MTDH-2026-049 en todo el Ecuador: 10 a 40 horas, 5 ejes obligatorios, convalidación Art. 3.1 y respaldo SUT (plazos 31 ene y 28 feb 2027). Cotiza hoy.',
     canonical: `${BASE_URL}/capacitacion-igualdad-salarial`,
-    keywords: 'acuerdo ministerial mtdh-2026-049, ley organica igualdad salarial ecuador, prorroga igualdad salarial sut 2027, mdt-2025-006, mdt-2025-184 planes de igualdad, convalidacion horas igualdad salarial, capacitacion 10 a 40 horas igualdad salarial',
+    keywords: 'acuerdo ministerial mtdh-2026-049, acuerdo ministerial mdt-2025-006, capacitacion igualdad salarial ecuador, prorroga igualdad salarial sut 2027, convalidacion horas art 3.1, capacitacion 10 a 40 horas igualdad salarial, representante legal directorio igualdad salarial, infraccion grave art 42 codigo del trabajo',
     structuredData: generateIgualdadSalarialJsonLd
   },
   'verificar-certificado': {
